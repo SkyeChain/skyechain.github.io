@@ -10,6 +10,7 @@
 <link rel="icon" href="../art/icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="../figures.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -20,6 +21,7 @@
 </nav>
 <div class="wiki">
 <main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<div class="scene" data-gen="scene-node"><img src="../art/realm_5.png" alt="" width="1024" height="256"></div>
 <h1>Running a node</h1>
 <p>The game window already runs a full node. You can also run one without the window, for example on a small computer that stays on.</p>
 <pre><code>cargo build --release -p skyechain
@@ -46,33 +48,43 @@ target/release/skyechain-node --dir my-node --join 'HOST#CODE'</code></pre>
                   machine only unless you give an IP
   --audit         check the saved ledger and exit</pre>
 <h2>Ports</h2>
+<div class="ports">
+<div><span class="ico i-heroes"></span><b>New players</b>join on port <span data-gen="welcome_port">26657</span></div>
+<div><span class="ico i-node"></span><b>Other nodes</b>trade blocks on port <span data-gen="port">26656</span></div>
+<div class="you"><span class="ico i-chain"></span><b>Your node</b>checks every block</div>
+<div><span class="ico i-xp"></span><b>Block explorer</b>reads from the port you give to <code>--api</code></div>
+</div>
 <p>A node talks to other nodes on TCP port <span data-gen="port">26656</span> and welcomes new players on <span data-gen="welcome_port">26657</span>, the port after it. Open both if others should be able to join through you.</p>
 <p>If you sign blocks, start your node with <code>--peer HOST</code> for every other signer. Nodes behind a home router or a cloud address cannot find each other on their own. Without this they are connected only through the node they joined, and the realm pauses when that node goes offline.</p>
 <h2>With Docker or on AWS</h2>
 <p>The <a href="https://github.com/SkyeChain/skyechain">public chain repository</a> has a <code>deploy/</code> folder with a container image, a compose file for signers, and Terraform for one node on AWS ECS. Its <code>README.md</code> has the steps.</p>
 <h2>How much history a node keeps</h2>
+<div class="timeline" role="img" aria-label="Older blocks are removed. The newest blocks and the full current state are kept.">
+<svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-line" width="55%" height="100%"/><rect class="fill-sky" x="55%" width="42%" height="100%"/><rect class="fill-gold" x="97%" width="3%" height="100%"/></svg>
+<div class="ends"><span>Older blocks, removed</span><span>Last <span data-gen="keep_blocks">20,000</span> blocks, kept</span><span>State now</span></div>
+</div>
 <p>A normal node keeps the last <span data-gen="keep_blocks">20,000</span> blocks, about <span data-gen="keep_hours">22</span> hours, and removes older ones. It always keeps the full current state. With <code>--archive</code> it keeps every block from then on.</p>
 <p>A new node downloads the current state instead of old blocks, so it starts without history. <code>--full-sync</code> checks every block since the beginning, and needs other nodes that still have them.</p>
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-node">
-<li><a href="index.html">Wiki home</a></li>
-<li><a href="start.html">Getting started</a></li>
-<li><a href="heroes.html">Heroes and ranks</a></li>
-<li><a href="roster.html">All heroes</a></li>
-<li><a href="summoning.html">Summoning and ascending</a></li>
-<li><a href="equipment.html">Equipment and rarities</a></li>
-<li><a href="designs.html">All item designs</a></li>
-<li><a href="crafting.html">Crafting and forging</a></li>
-<li><a href="goods.html">Materials and potions</a></li>
-<li><a href="talents.html">Talents and the codex</a></li>
-<li><a href="monsters.html">All monsters</a></li>
-<li><a href="stages.html">Stages and bosses</a></li>
-<li><a href="trading.html">Market and trading</a></li>
-<li><a href="node.html" aria-current="page">Running a node</a></li>
-<li><a href="signers.html">Signers and voting</a></li>
-<li><a href="chain.html">How the chain works</a></li>
-<li><a href="security.html">Security and its limits</a></li>
+<li><a href="index.html"><span class="ico i-xp"></span>Wiki home</a></li>
+<li><a href="start.html"><span class="ico i-check"></span>Getting started</a></li>
+<li><a href="heroes.html"><span class="ico i-heroes"></span>Heroes and ranks</a></li>
+<li><a href="roster.html"><span class="ico i-perk-might"></span>All heroes</a></li>
+<li><a href="summoning.html"><span class="ico i-summon"></span>Summoning and ascending</a></li>
+<li><a href="equipment.html"><span class="ico i-bag"></span>Equipment and rarities</a></li>
+<li><a href="designs.html"><span class="ico i-power"></span>All item designs</a></li>
+<li><a href="crafting.html"><span class="ico i-forge"></span>Crafting and forging</a></li>
+<li><a href="goods.html"><span class="ico i-shard-0"></span>Materials and potions</a></li>
+<li><a href="talents.html"><span class="ico i-trophy"></span>Talents and the codex</a></li>
+<li><a href="monsters.html"><span class="ico i-perk-slayer"></span>All monsters</a></li>
+<li><a href="stages.html"><span class="ico i-skull"></span>Stages and bosses</a></li>
+<li><a href="trading.html"><span class="ico i-gavel"></span>Market and trading</a></li>
+<li><a href="node.html" aria-current="page"><span class="ico i-node"></span>Running a node</a></li>
+<li><a href="signers.html"><span class="ico i-validator"></span>Signers and voting</a></li>
+<li><a href="chain.html"><span class="ico i-chain"></span>How the chain works</a></li>
+<li><a href="security.html"><span class="ico i-lock"></span>Security and its limits</a></li>
 </ul>
 </nav>
 </div>

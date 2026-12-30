@@ -42,10 +42,17 @@ pre { background: var(--deep); padding: 16px 20px; margin: 0 0 1.2em; overflow-x
 
 /* First screen: a desktop, with the game docked above the task bar. */
 .desk { display: flex; flex-direction: column; min-height: calc(100svh - 60px); --zoom: 2; }
-.pitch { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 28px 16px; }
-.pitch img { width: 440px; height: 120px; margin-bottom: 20px; }
-.pitch p { max-width: 62ch; margin: 12px 0 0; font-size: 19px; text-wrap: pretty; }
-.pitch .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 24px; }
+.pitch { flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: center; padding: 0 var(--edge); overflow: hidden; }
+.pitch > div:first-child { padding: 28px 0; }
+.pitch img { display: block; width: 440px; height: 120px; margin-bottom: 24px; }
+.pitch p { max-width: 52ch; margin: 12px 0 0; font-size: 19px; text-wrap: pretty; }
+.pitch .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+/* The two giants stand on the strip: the art leaves 8 of its 128 rows under their feet. */
+.giants { align-self: end; display: flex; margin: 0 -24px -24px 0; }
+.giants .big { width: 384px; height: 384px; background-size: 1536px 384px; animation: giant .8s steps(4) infinite, arrive .5s steps(8) backwards; }
+.giants .big + .big { margin-left: -96px; animation-delay: -.3s, .15s; }
+@keyframes giant { to { background-position-x: -1536px; } }
+@keyframes arrive { from { transform: translateX(96px); opacity: 0; } }
 .strip { position: relative; height: calc(128px * var(--zoom)); overflow: hidden; border-top: 2px solid var(--deep); }
 .layer { position: absolute; inset: 0; background-size: calc(512px * var(--zoom)) 100%; animation: walk 40s steps(512) infinite; }
 .layer.l0 { background-image: url(art/bg_0_0.png); animation: none; }
@@ -61,7 +68,7 @@ pre { background: var(--deep); padding: 16px 20px; margin: 0 0 1.2em; overflow-x
 .h2 { left: calc(96px * var(--zoom)); background-image: url(art/hero_berserker.png); animation-delay: -.1s; }
 .h3 { left: calc(144px * var(--zoom)); background-image: url(art/hero_knight.png); }
 .strip button { position: absolute; right: 12px; top: 12px; }
-.paused .layer, .paused .hero { animation-play-state: paused; }
+.paused .layer, .paused .hero, .paused .big { animation-play-state: paused; }
 
 .part { padding: 88px var(--edge); }
 .part.alt { background: var(--panel); }
@@ -72,14 +79,15 @@ pre { background: var(--deep); padding: 16px 20px; margin: 0 0 1.2em; overflow-x
 .whole { width: fit-content; max-width: 100%; border: 8px solid var(--deep); background: var(--deep); }
 .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 16px; }
 .pair h3 { color: var(--ink); }
-.pair p { max-width: 52ch; min-height: 3.2em; }
+.pair p { max-width: 52ch; }
 .pair .crop { height: 242px; }
 .pair .crop img { width: 640px; }
-.realms { padding-left: 0; padding-right: 0; }
-.realms > h2, .realms > h2 + p { margin-left: var(--edge); margin-right: var(--edge); }
-.realms .crop { display: flex; justify-content: center; }
-.realms .crop img { flex: none; }
-.realms .crop + .crop { margin-top: 12px; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 640px; gap: 40px; align-items: center; }
+.split h2 { margin-bottom: 12px; }
+.split .crop img { width: 640px; }
+.wall { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.map img, .crop img { transition: filter .15s; }
+.map li:hover img, .crop:hover img { filter: brightness(1.12); }
 .faces { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(9, 96px); justify-content: space-between; gap: 32px 0; }
 .portrait { display: block; width: 96px; height: 96px; background-color: #2a2350; }
 span.portrait { background-image: url(art/portraits.png); background-size: 288px 96px; }
@@ -87,6 +95,9 @@ span.portrait { background-image: url(art/portraits.png); background-size: 288px
 .face-2 { background-position-x: -192px; }
 .facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 40px; }
 .facts h3, .limits h3 { color: var(--sky); }
+.get > div { padding: 24px; background: var(--panel); }
+.limits > div { position: relative; padding-left: 52px; }
+.limits .ico { position: absolute; left: 0; top: 2px; }
 .roll { list-style: none; display: grid; grid-template-columns: repeat(11, 1fr); padding: 0; margin: 0; }
 .roll li { position: relative; height: 72px; border: 4px solid var(--night); background: var(--line); display: grid; place-items: center; font: 24px/24px Skyechain, monospace; }
 .roll li:first-child { background: var(--sky); color: var(--deep); }
@@ -101,18 +112,23 @@ span.portrait { background-image: url(art/portraits.png); background-size: 288px
 .foot { padding: 40px var(--edge); background: var(--deep); color: var(--dim); border-top: 2px solid var(--line); font-size: 15px; }
 .foot p { margin: 0 0 8px; max-width: 90ch; }
 
-@media (min-width: 1200px) and (min-height: 860px) {
+@media (min-width: 1200px) and (min-height: 960px) {
   .desk { --zoom: 3; }
-}
-@media (min-width: 1200px) and (min-height: 1000px) {
-  .pitch img { width: 660px; height: 180px; }
 }
 @media (max-width: 1311px) {
   .crop img { width: 640px; }
-  .pair { grid-template-columns: minmax(0, 640px); }
+  .pair, .split { grid-template-columns: minmax(0, 640px); }
+  .wall { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .giants .big-frostwitch { display: none; }
+  .giants .big + .big { margin-left: 0; }
   .faces { grid-template-columns: repeat(6, 96px); }
 }
 @media (max-width: 860px) {
+  .pitch { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .pitch > div:first-child { padding-bottom: 0; }
+  .giants { justify-self: center; margin: 0 0 -16px; }
+  .giants .big { width: 256px; height: 256px; background-size: 1024px 256px; animation-name: breathe, arrive; animation-play-state: running; }
+  .giants .big-frostwitch { display: block; }
   .facts, .limits { grid-template-columns: minmax(0, 1fr); gap: 24px; }
   .pair p { min-height: 0; }
   pre:not([data-gen]) { white-space: pre-wrap; }
@@ -126,14 +142,16 @@ span.portrait { background-image: url(art/portraits.png); background-size: 288px
   .faces { grid-template-columns: repeat(3, 96px); justify-content: space-evenly; }
 }
 @media (max-width: 480px) {
-  .pitch img { width: 220px; height: 60px; }
+  .pitch img { width: 220px; height: 60px; margin-bottom: 12px; }
+  .giants .big { width: 128px; height: 128px; background-size: 512px 128px; animation-name: none; }
+  .giants { margin-bottom: -8px; }
   h2 { font-size: 24px; line-height: 36px; }
   .pitch h1 { font-size: 24px; line-height: 36px; }
   .pitch p { font-size: 17px; }
   .actions .button { width: 100%; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .layer, .hero { animation: none; }
+  .layer, .hero, .giants .big { animation: none; }
   .strip button { display: none; }
   .button:active, button:active { transform: none; }
 }

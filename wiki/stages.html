@@ -10,6 +10,7 @@
 <link rel="icon" href="../art/icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="../figures.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -20,55 +21,58 @@
 </nav>
 <div class="wiki">
 <main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<div class="scene" data-gen="scene-stages"><img src="../art/realm_2.png" alt="" width="1024" height="256"></div>
 <h1>Stages and bosses</h1>
 <p>There are <span data-gen="stages">10,000</span> stages. The realm changes every <span data-gen="stages_per_realm">10</span> stages, and after the last realm the first one returns and asks for more power.</p>
 <h2>Realms</h2>
-<p class="bosses" data-gen="bosses">
-<img class="boss" src="../art/boss_0.png" alt="Elder Treant" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_1.png" alt="Lich King" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_2.png" alt="Cinder Dragon" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_3.png" alt="Glacier Giant" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_4.png" alt="Storm Titan" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_5.png" alt="Crown Below" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_6.png" alt="Walking Kiln" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_7.png" alt="Sun-Eater" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_8.png" alt="Spore Queen" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_9.png" alt="Storm Bison" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_10.png" alt="Barley King" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_11.png" alt="Threefold Geode" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_12.png" alt="Lady of the Nine Bells" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_13.png" alt="Sinking Parish" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_14.png" alt="Last Archivist" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_15.png" alt="Cannon Captain" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_16.png" alt="Fourfold Hammer" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_17.png" alt="Moon Moth Empress" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_18.png" alt="Reassembled Titan" width="128" height="128" loading="lazy">
-<img class="boss" src="../art/boss_19.png" alt="Sleepless Sovereign" width="128" height="128" loading="lazy">
-</p>
-<div class="scroll" tabindex="0" role="region" aria-label="Realms"><table class=""><thead><tr><th scope="col">Realm</th><th scope="col">Gear and shards</th><th scope="col">Boss</th><th scope="col">First stages</th></tr></thead><tbody data-gen="realm_table">
-<tr><th scope="row">Verdant Vale</th><td>Verdant</td><td>Elder Treant</td><td>1 to 10</td></tr>
-<tr><th scope="row">Hollow Crypt</th><td>Hollow</td><td>Lich King</td><td>11 to 20</td></tr>
-<tr><th scope="row">Ember Wastes</th><td>Ember</td><td>Cinder Dragon</td><td>21 to 30</td></tr>
-<tr><th scope="row">Frostspire</th><td>Frost</td><td>Glacier Giant</td><td>31 to 40</td></tr>
-<tr><th scope="row">Skye Citadel</th><td>Skye</td><td>Storm Titan</td><td>41 to 50</td></tr>
-<tr><th scope="row">Sunken Reef</th><td>Frost</td><td>Crown Below</td><td>51 to 60</td></tr>
-<tr><th scope="row">Clockwork Foundry</th><td>Ember</td><td>Walking Kiln</td><td>61 to 70</td></tr>
-<tr><th scope="row">Sunscorched Dunes</th><td>Ember</td><td>Sun-Eater</td><td>71 to 80</td></tr>
-<tr><th scope="row">Fungal Deep</th><td>Hollow</td><td>Spore Queen</td><td>81 to 90</td></tr>
-<tr><th scope="row">Thunder Steppe</th><td>Skye</td><td>Storm Bison</td><td>91 to 100</td></tr>
-<tr><th scope="row">Harvest Fields</th><td>Verdant</td><td>Barley King</td><td>101 to 110</td></tr>
-<tr><th scope="row">Crystal Hollows</th><td>Frost</td><td>Threefold Geode</td><td>111 to 120</td></tr>
-<tr><th scope="row">Blossom Shrine</th><td>Verdant</td><td>Lady of the Nine Bells</td><td>121 to 130</td></tr>
-<tr><th scope="row">Plague Marsh</th><td>Hollow</td><td>Sinking Parish</td><td>131 to 140</td></tr>
-<tr><th scope="row">Forgotten Library</th><td>Hollow</td><td>Last Archivist</td><td>141 to 150</td></tr>
-<tr><th scope="row">Pirate Skyport</th><td>Skye</td><td>Cannon Captain</td><td>151 to 160</td></tr>
-<tr><th scope="row">Obsidian Forge</th><td>Ember</td><td>Fourfold Hammer</td><td>161 to 170</td></tr>
-<tr><th scope="row">Moonlit Garden</th><td>Verdant</td><td>Moon Moth Empress</td><td>171 to 180</td></tr>
-<tr><th scope="row">Titan's Graveyard</th><td>Frost</td><td>Reassembled Titan</td><td>181 to 190</td></tr>
-<tr><th scope="row">Starless Rift</th><td>Skye</td><td>Sleepless Sovereign</td><td>191 to 200</td></tr>
-</tbody></table></div>
+<p>The gem beside a realm shows which set of gear and shards drops there.</p>
+<ol class="map" data-gen="realm_map">
+<li><img src="../art/realm_0.png" alt="Elder Treant and three monsters in the Verdant Vale" width="512" height="128" loading="lazy"><span class="ico i-shard-0" role="img" aria-label="Verdant set"></span><span><b>Verdant Vale</b> Elder Treant<br>Stages 1 to 10</span></li>
+<li><img src="../art/realm_1.png" alt="Lich King and three monsters in the Hollow Crypt" width="512" height="128" loading="lazy"><span class="ico i-shard-1" role="img" aria-label="Hollow set"></span><span><b>Hollow Crypt</b> Lich King<br>Stages 11 to 20</span></li>
+<li><img src="../art/realm_2.png" alt="Cinder Dragon and three monsters in the Ember Wastes" width="512" height="128" loading="lazy"><span class="ico i-shard-2" role="img" aria-label="Ember set"></span><span><b>Ember Wastes</b> Cinder Dragon<br>Stages 21 to 30</span></li>
+<li><img src="../art/realm_3.png" alt="Glacier Giant and three monsters in the Frostspire" width="512" height="128" loading="lazy"><span class="ico i-shard-3" role="img" aria-label="Frost set"></span><span><b>Frostspire</b> Glacier Giant<br>Stages 31 to 40</span></li>
+<li><img src="../art/realm_4.png" alt="Storm Titan and three monsters in the Skye Citadel" width="512" height="128" loading="lazy"><span class="ico i-shard-4" role="img" aria-label="Skye set"></span><span><b>Skye Citadel</b> Storm Titan<br>Stages 41 to 50</span></li>
+<li><img src="../art/realm_5.png" alt="Crown Below and three monsters in the Sunken Reef" width="512" height="128" loading="lazy"><span class="ico i-shard-3" role="img" aria-label="Frost set"></span><span><b>Sunken Reef</b> Crown Below<br>Stages 51 to 60</span></li>
+<li><img src="../art/realm_6.png" alt="Walking Kiln and three monsters in the Clockwork Foundry" width="512" height="128" loading="lazy"><span class="ico i-shard-2" role="img" aria-label="Ember set"></span><span><b>Clockwork Foundry</b> Walking Kiln<br>Stages 61 to 70</span></li>
+<li><img src="../art/realm_7.png" alt="Sun-Eater and three monsters in the Sunscorched Dunes" width="512" height="128" loading="lazy"><span class="ico i-shard-2" role="img" aria-label="Ember set"></span><span><b>Sunscorched Dunes</b> Sun-Eater<br>Stages 71 to 80</span></li>
+<li><img src="../art/realm_8.png" alt="Spore Queen and three monsters in the Fungal Deep" width="512" height="128" loading="lazy"><span class="ico i-shard-1" role="img" aria-label="Hollow set"></span><span><b>Fungal Deep</b> Spore Queen<br>Stages 81 to 90</span></li>
+<li><img src="../art/realm_9.png" alt="Storm Bison and three monsters in the Thunder Steppe" width="512" height="128" loading="lazy"><span class="ico i-shard-4" role="img" aria-label="Skye set"></span><span><b>Thunder Steppe</b> Storm Bison<br>Stages 91 to 100</span></li>
+<li><img src="../art/realm_10.png" alt="Barley King and three monsters in the Harvest Fields" width="512" height="128" loading="lazy"><span class="ico i-shard-0" role="img" aria-label="Verdant set"></span><span><b>Harvest Fields</b> Barley King<br>Stages 101 to 110</span></li>
+<li><img src="../art/realm_11.png" alt="Threefold Geode and three monsters in the Crystal Hollows" width="512" height="128" loading="lazy"><span class="ico i-shard-3" role="img" aria-label="Frost set"></span><span><b>Crystal Hollows</b> Threefold Geode<br>Stages 111 to 120</span></li>
+<li><img src="../art/realm_12.png" alt="Lady of the Nine Bells and three monsters in the Blossom Shrine" width="512" height="128" loading="lazy"><span class="ico i-shard-0" role="img" aria-label="Verdant set"></span><span><b>Blossom Shrine</b> Lady of the Nine Bells<br>Stages 121 to 130</span></li>
+<li><img src="../art/realm_13.png" alt="Sinking Parish and three monsters in the Plague Marsh" width="512" height="128" loading="lazy"><span class="ico i-shard-1" role="img" aria-label="Hollow set"></span><span><b>Plague Marsh</b> Sinking Parish<br>Stages 131 to 140</span></li>
+<li><img src="../art/realm_14.png" alt="Last Archivist and three monsters in the Forgotten Library" width="512" height="128" loading="lazy"><span class="ico i-shard-1" role="img" aria-label="Hollow set"></span><span><b>Forgotten Library</b> Last Archivist<br>Stages 141 to 150</span></li>
+<li><img src="../art/realm_15.png" alt="Cannon Captain and three monsters in the Pirate Skyport" width="512" height="128" loading="lazy"><span class="ico i-shard-4" role="img" aria-label="Skye set"></span><span><b>Pirate Skyport</b> Cannon Captain<br>Stages 151 to 160</span></li>
+<li><img src="../art/realm_16.png" alt="Fourfold Hammer and three monsters in the Obsidian Forge" width="512" height="128" loading="lazy"><span class="ico i-shard-2" role="img" aria-label="Ember set"></span><span><b>Obsidian Forge</b> Fourfold Hammer<br>Stages 161 to 170</span></li>
+<li><img src="../art/realm_17.png" alt="Moon Moth Empress and three monsters in the Moonlit Garden" width="512" height="128" loading="lazy"><span class="ico i-shard-0" role="img" aria-label="Verdant set"></span><span><b>Moonlit Garden</b> Moon Moth Empress<br>Stages 171 to 180</span></li>
+<li><img src="../art/realm_18.png" alt="Reassembled Titan and three monsters in the Titan's Graveyard" width="512" height="128" loading="lazy"><span class="ico i-shard-3" role="img" aria-label="Frost set"></span><span><b>Titan's Graveyard</b> Reassembled Titan<br>Stages 181 to 190</span></li>
+<li><img src="../art/realm_19.png" alt="Sleepless Sovereign and three monsters in the Starless Rift" width="512" height="128" loading="lazy"><span class="ico i-shard-4" role="img" aria-label="Skye set"></span><span><b>Starless Rift</b> Sleepless Sovereign<br>Stages 191 to 200</span></li>
+</ol>
 <h2>What a stage asks and pays</h2>
 <p>A party with exactly the needed power kills one monster every <span data-gen="kill_seconds">5</span> seconds. More power kills faster, up to two and a half times. Less power is slower, down to a tenth.</p>
+<p>Power needed at the last stage of each realm, coloured by its set:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Power needed at the last stage of each realm"><ol class="cols many" data-gen="fig_climb">
+<li><span>140</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-0" y="99.34%" width="100%" height="0.66%"/></svg><b>10</b></li>
+<li><span>422</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-1" y="98.01%" width="100%" height="1.99%"/></svg><b>20</b></li>
+<li><span>855</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-2" y="95.97%" width="100%" height="4.03%"/></svg><b>30</b></li>
+<li><span>1.4k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-3" y="93.22%" width="100%" height="6.78%"/></svg><b>40</b></li>
+<li><span>2.1k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-4" y="89.76%" width="100%" height="10.24%"/></svg><b>50</b></li>
+<li><span>3.0k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-3" y="85.60%" width="100%" height="14.40%"/></svg><b>60</b></li>
+<li><span>4.0k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-2" y="80.73%" width="100%" height="19.27%"/></svg><b>70</b></li>
+<li><span>5.2k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-2" y="75.16%" width="100%" height="24.84%"/></svg><b>80</b></li>
+<li><span>6.6k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-1" y="68.87%" width="100%" height="31.13%"/></svg><b>90</b></li>
+<li><span>8.0k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-4" y="61.88%" width="100%" height="38.12%"/></svg><b>100</b></li>
+<li><span>9.7k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-0" y="53.95%" width="100%" height="46.05%"/></svg><b>110</b></li>
+<li><span>11.0k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-3" y="47.92%" width="100%" height="52.08%"/></svg><b>120</b></li>
+<li><span>12.2k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-0" y="42.05%" width="100%" height="57.95%"/></svg><b>130</b></li>
+<li><span>13.5k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-1" y="36.11%" width="100%" height="63.89%"/></svg><b>140</b></li>
+<li><span>14.7k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-1" y="30.31%" width="100%" height="69.69%"/></svg><b>150</b></li>
+<li><span>16.0k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-4" y="24.34%" width="100%" height="75.66%"/></svg><b>160</b></li>
+<li><span>17.2k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-2" y="18.41%" width="100%" height="81.59%"/></svg><b>170</b></li>
+<li><span>18.5k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-0" y="12.33%" width="100%" height="87.67%"/></svg><b>180</b></li>
+<li><span>19.8k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-3" y="6.34%" width="100%" height="93.66%"/></svg><b>190</b></li>
+<li><span>21.2k</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-set-4" y="0.00%" width="100%" height="100.00%"/></svg><b>200</b></li>
+</ol></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Stages"><table class="num"><thead><tr><th scope="col">Stage</th><th scope="col">Realm</th><th scope="col">Power needed</th><th scope="col">Gold per kill</th><th scope="col">Experience per kill</th></tr></thead><tbody data-gen="stage_table">
 <tr><th scope="row">1</th><td>Verdant Vale</td><td>14</td><td>1</td><td>3</td></tr>
 <tr><th scope="row">5</th><td>Verdant Vale</td><td>55</td><td>2</td><td>7</td></tr>
@@ -87,6 +91,21 @@
 <p>One item drops for every <span data-gen="kills_per_drop">30</span> kills on average, and one claim gives at most <span data-gen="max_drops">24</span>. The odds of each rarity are on the <a href="equipment.html">equipment page</a>.</p>
 <h2>Bosses</h2>
 <p>Every stage up to <span data-gen="last_boss">9,999</span> has a boss. Your chance depends on your party's power compared with what the stage needs:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Chance to win at stage 100, by your power"><ol class="cols" data-gen="fig_boss">
+<li><span>0%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-bad" y="100.00%" width="100%" height="0.00%"/></svg><b>40%</b></li>
+<li><span>5%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-bad" y="95.00%" width="100%" height="5.00%"/></svg><b>50%</b></li>
+<li><span>14%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-bad" y="86.00%" width="100%" height="14.00%"/></svg><b>60%</b></li>
+<li><span>23%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-bad" y="77.00%" width="100%" height="23.00%"/></svg><b>70%</b></li>
+<li><span>32%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-bad" y="68.00%" width="100%" height="32.00%"/></svg><b>80%</b></li>
+<li><span>41%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-bad" y="59.00%" width="100%" height="41.00%"/></svg><b>90%</b></li>
+<li><span>50%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="50.00%" width="100%" height="50.00%"/></svg><b>100%</b></li>
+<li><span>60%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="40.00%" width="100%" height="60.00%"/></svg><b>110%</b></li>
+<li><span>69%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="31.00%" width="100%" height="69.00%"/></svg><b>120%</b></li>
+<li><span>78%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="22.00%" width="100%" height="78.00%"/></svg><b>130%</b></li>
+<li><span>87%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="13.00%" width="100%" height="87.00%"/></svg><b>140%</b></li>
+<li><span>95%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="5.00%" width="100%" height="95.00%"/></svg><b>150%</b></li>
+<li><span>95%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-good" y="5.00%" width="100%" height="95.00%"/></svg><b>160%</b></li>
+</ol></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Boss chances at stage 100"><table class="num"><thead><tr><th scope="col">Your power</th><th scope="col">Chance to win</th></tr></thead><tbody data-gen="boss_table">
 <tr><th scope="row">50%</th><td>5%</td></tr>
 <tr><th scope="row">75%</th><td>28%</td></tr>
@@ -103,23 +122,23 @@
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-stages">
-<li><a href="index.html">Wiki home</a></li>
-<li><a href="start.html">Getting started</a></li>
-<li><a href="heroes.html">Heroes and ranks</a></li>
-<li><a href="roster.html">All heroes</a></li>
-<li><a href="summoning.html">Summoning and ascending</a></li>
-<li><a href="equipment.html">Equipment and rarities</a></li>
-<li><a href="designs.html">All item designs</a></li>
-<li><a href="crafting.html">Crafting and forging</a></li>
-<li><a href="goods.html">Materials and potions</a></li>
-<li><a href="talents.html">Talents and the codex</a></li>
-<li><a href="monsters.html">All monsters</a></li>
-<li><a href="stages.html" aria-current="page">Stages and bosses</a></li>
-<li><a href="trading.html">Market and trading</a></li>
-<li><a href="node.html">Running a node</a></li>
-<li><a href="signers.html">Signers and voting</a></li>
-<li><a href="chain.html">How the chain works</a></li>
-<li><a href="security.html">Security and its limits</a></li>
+<li><a href="index.html"><span class="ico i-xp"></span>Wiki home</a></li>
+<li><a href="start.html"><span class="ico i-check"></span>Getting started</a></li>
+<li><a href="heroes.html"><span class="ico i-heroes"></span>Heroes and ranks</a></li>
+<li><a href="roster.html"><span class="ico i-perk-might"></span>All heroes</a></li>
+<li><a href="summoning.html"><span class="ico i-summon"></span>Summoning and ascending</a></li>
+<li><a href="equipment.html"><span class="ico i-bag"></span>Equipment and rarities</a></li>
+<li><a href="designs.html"><span class="ico i-power"></span>All item designs</a></li>
+<li><a href="crafting.html"><span class="ico i-forge"></span>Crafting and forging</a></li>
+<li><a href="goods.html"><span class="ico i-shard-0"></span>Materials and potions</a></li>
+<li><a href="talents.html"><span class="ico i-trophy"></span>Talents and the codex</a></li>
+<li><a href="monsters.html"><span class="ico i-perk-slayer"></span>All monsters</a></li>
+<li><a href="stages.html" aria-current="page"><span class="ico i-skull"></span>Stages and bosses</a></li>
+<li><a href="trading.html"><span class="ico i-gavel"></span>Market and trading</a></li>
+<li><a href="node.html"><span class="ico i-node"></span>Running a node</a></li>
+<li><a href="signers.html"><span class="ico i-validator"></span>Signers and voting</a></li>
+<li><a href="chain.html"><span class="ico i-chain"></span>How the chain works</a></li>
+<li><a href="security.html"><span class="ico i-lock"></span>Security and its limits</a></li>
 </ul>
 </nav>
 </div>

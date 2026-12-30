@@ -10,6 +10,7 @@
 <link rel="icon" href="../art/icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="../figures.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -20,23 +21,40 @@
 </nav>
 <div class="wiki">
 <main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<div class="scene" data-gen="scene-crafting"><img src="../art/realm_16.png" alt="" width="1024" height="256"></div>
 <h1>Crafting and forging</h1>
 <h2>Craft an item</h2>
+<ol class="flow">
+<li><span class="ico i-shard-2"></span><b>Shards</b>From hunting, bosses and salvaged gear of one set.</li>
+<li><span class="ico i-coin"></span><b>Gold</b>Finer quality costs more of it.</li>
+<li><span class="ico i-forge"></span><b>Craft</b>Pick the type, the set and the quality.</li>
+<li><span class="ico i-power"></span><b>A new item</b>Luck picks the rarity.</li>
+</ol>
 <p>You choose the type and the set. The quality you pay for sets the odds of each rarity. The item's level is your highest open stage.</p>
 <div class="scroll" tabindex="0" role="region" aria-label="Crafting costs and odds"><table class="num"><thead><tr data-gen="rarity_columns"><th scope="col">Quality</th><th scope="col">Shards</th><th scope="col">Gold</th><th scope="col">Materials</th><th scope="col" class="rarity-0">Common</th><th scope="col" class="rarity-1">Uncommon</th><th scope="col" class="rarity-2">Rare</th><th scope="col" class="rarity-3">Epic</th><th scope="col" class="rarity-4">Legendary</th><th scope="col" class="rarity-5">Mythic</th></tr></thead><tbody data-gen="craft_cost">
 <tr><th scope="row">Simple</th><td>30</td><td>20</td><td>None</td><td>45%</td><td>35%</td><td>15%</td><td>4.5%</td><td>0.48%</td><td>0.02%</td></tr>
 <tr><th scope="row">Fine</th><td>120</td><td>120</td><td>4 rare</td><td>None</td><td>45%</td><td>38%</td><td>14.5%</td><td>2.4%</td><td>0.1%</td></tr>
 <tr><th scope="row">Masterwork</th><td>500</td><td>600</td><td>2 boss</td><td>None</td><td>None</td><td>50%</td><td>38%</td><td>11%</td><td>1%</td></tr>
 </tbody></table></div>
+<div class="odds"><p>Simple <span>best: <span data-gen="fig_craft_simple_best">0.02% Mythic</span></span></p><div data-gen="fig_craft_simple"><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rarity-0" x="0.000%" width="45.000%" height="100%"/><rect class="fill-rarity-1" x="45.000%" width="35.000%" height="100%"/><rect class="fill-rarity-2" x="80.000%" width="15.000%" height="100%"/><rect class="fill-rarity-3" x="95.000%" width="4.500%" height="100%"/><rect class="fill-rarity-4" x="99.500%" width="0.480%" height="100%"/><rect class="fill-rarity-5" x="99.980%" width="0.020%" height="100%"/></svg></div><p>Fine <span>best: <span data-gen="fig_craft_fine_best">0.1% Mythic</span></span></p><div data-gen="fig_craft_fine"><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rarity-0" x="0.000%" width="0.000%" height="100%"/><rect class="fill-rarity-1" x="0.000%" width="45.000%" height="100%"/><rect class="fill-rarity-2" x="45.000%" width="38.000%" height="100%"/><rect class="fill-rarity-3" x="83.000%" width="14.500%" height="100%"/><rect class="fill-rarity-4" x="97.500%" width="2.400%" height="100%"/><rect class="fill-rarity-5" x="99.900%" width="0.100%" height="100%"/></svg></div><p>Masterwork <span>best: <span data-gen="fig_craft_master_best">1% Mythic</span></span></p><div data-gen="fig_craft_master"><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rarity-0" x="0.000%" width="0.000%" height="100%"/><rect class="fill-rarity-1" x="0.000%" width="0.000%" height="100%"/><rect class="fill-rarity-2" x="0.000%" width="50.000%" height="100%"/><rect class="fill-rarity-3" x="50.000%" width="38.000%" height="100%"/><rect class="fill-rarity-4" x="88.000%" width="11.000%" height="100%"/><rect class="fill-rarity-5" x="99.000%" width="1.000%" height="100%"/></svg></div></div>
+<ul class="key" data-gen="fig_key"><li class="rarity-0">Common</li><li class="rarity-1">Uncommon</li><li class="rarity-2">Rare</li><li class="rarity-3">Epic</li><li class="rarity-4">Legendary</li><li class="rarity-5">Mythic</li></ul>
 <p>Shards must be from the set you craft for. The design is that of the last realm of the set on the way to your highest open stage, and the <a href="goods.html">materials</a> come from that realm too.</p>
 <h2>Where shards come from</h2>
-<ul>
-<li>One shard for every <span data-gen="kills_per_shard">10</span> kills in a realm of that set, counted per claim.</li>
-<li><span data-gen="boss_shards">20</span> shards for beating a boss there.</li>
-<li>Salvaging gear of that set.</li>
+<ul class="perks">
+<li><span class="ico i-power"></span>One shard for every <span data-gen="kills_per_shard">10</span> kills in a realm of that set, counted per claim.</li>
+<li><span class="ico i-skull"></span><span data-gen="boss_shards">20</span> shards for beating a boss there.</li>
+<li><span class="ico i-salvage"></span>Salvaging gear of that set.</li>
 </ul>
 <h2>Forge three into one</h2>
 <p>Melt three items of one rarity into one of the next. It always works. The new type comes from one of the three at random, and so does the set. The level is their average, rounded up. Upgrades on the melted items are lost.</p>
+<ol class="rarities chain" data-gen="fig_forge">
+<li><span class="item big-item hammer col-0 row-2"></span><b class="rarity-0">Common</b><span>From drops</span></li>
+<li><span class="item big-item hammer col-1 row-2"></span><b class="rarity-1">Uncommon</b><span>3 Common, 10 gold</span></li>
+<li><span class="item big-item hammer col-2 row-2"></span><b class="rarity-2">Rare</b><span>3 Uncommon, 40 gold</span></li>
+<li><span class="item big-item hammer col-3 row-2"></span><b class="rarity-3">Epic</b><span>3 Rare, 90 gold</span></li>
+<li><span class="item big-item hammer col-4 row-2"></span><b class="rarity-4">Legendary</b><span>3 Epic, 160 gold</span></li>
+<li><span class="item big-item hammer col-5 row-2"></span><b class="rarity-5">Mythic</b><span>3 Legendary, 250 gold</span></li>
+</ol>
 <div class="scroll" tabindex="0" role="region" aria-label="Forging"><table class="num"><thead><tr><th scope="col">Three of</th><th scope="col">Become one</th><th scope="col">Gold</th></tr></thead><tbody data-gen="forge">
 <tr><th scope="row"><span class="rarity-0">Common</span></th><td>Uncommon</td><td>10</td></tr>
 <tr><th scope="row"><span class="rarity-1">Uncommon</span></th><td>Rare</td><td>40</td></tr>
@@ -46,6 +64,19 @@
 </tbody></table></div>
 <h2>Upgrade an item</h2>
 <p>Each upgrade adds <span data-gen="plus_pct">8</span>% of the item's found power, up to +<span data-gen="max_plus">10</span>. It always works and costs shards of the item's set.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Power of an item at each upgrade"><ol class="cols" data-gen="fig_upgrade">
+<li><span>100%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="44.44%" width="100%" height="55.56%"/></svg><b>+0</b></li>
+<li><span>108%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="40.00%" width="100%" height="60.00%"/></svg><b>+1</b></li>
+<li><span>116%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="35.56%" width="100%" height="64.44%"/></svg><b>+2</b></li>
+<li><span>124%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="31.11%" width="100%" height="68.89%"/></svg><b>+3</b></li>
+<li><span>132%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="26.67%" width="100%" height="73.33%"/></svg><b>+4</b></li>
+<li><span>140%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="22.22%" width="100%" height="77.78%"/></svg><b>+5</b></li>
+<li><span>148%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="17.78%" width="100%" height="82.22%"/></svg><b>+6</b></li>
+<li><span>156%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="13.33%" width="100%" height="86.67%"/></svg><b>+7</b></li>
+<li><span>164%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="8.89%" width="100%" height="91.11%"/></svg><b>+8</b></li>
+<li><span>172%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="4.44%" width="100%" height="95.56%"/></svg><b>+9</b></li>
+<li><span>180%</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-gold" y="0.00%" width="100%" height="100.00%"/></svg><b>+10</b></li>
+</ol></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Upgrade costs"><table class="num"><thead><tr><th scope="col">Rarity</th><th scope="col">Shards for +1</th><th scope="col">Gold for +1</th><th scope="col">Shards from 0 to the top</th><th scope="col">Gold from 0 to the top</th></tr></thead><tbody data-gen="upgrade">
 <tr><th scope="row"><span class="rarity-0">Common</span></th><td>4</td><td>20</td><td>220</td><td>1,100</td></tr>
 <tr><th scope="row"><span class="rarity-1">Uncommon</span></th><td>8</td><td>40</td><td>440</td><td>2,200</td></tr>
@@ -58,23 +89,23 @@
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-crafting">
-<li><a href="index.html">Wiki home</a></li>
-<li><a href="start.html">Getting started</a></li>
-<li><a href="heroes.html">Heroes and ranks</a></li>
-<li><a href="roster.html">All heroes</a></li>
-<li><a href="summoning.html">Summoning and ascending</a></li>
-<li><a href="equipment.html">Equipment and rarities</a></li>
-<li><a href="designs.html">All item designs</a></li>
-<li><a href="crafting.html" aria-current="page">Crafting and forging</a></li>
-<li><a href="goods.html">Materials and potions</a></li>
-<li><a href="talents.html">Talents and the codex</a></li>
-<li><a href="monsters.html">All monsters</a></li>
-<li><a href="stages.html">Stages and bosses</a></li>
-<li><a href="trading.html">Market and trading</a></li>
-<li><a href="node.html">Running a node</a></li>
-<li><a href="signers.html">Signers and voting</a></li>
-<li><a href="chain.html">How the chain works</a></li>
-<li><a href="security.html">Security and its limits</a></li>
+<li><a href="index.html"><span class="ico i-xp"></span>Wiki home</a></li>
+<li><a href="start.html"><span class="ico i-check"></span>Getting started</a></li>
+<li><a href="heroes.html"><span class="ico i-heroes"></span>Heroes and ranks</a></li>
+<li><a href="roster.html"><span class="ico i-perk-might"></span>All heroes</a></li>
+<li><a href="summoning.html"><span class="ico i-summon"></span>Summoning and ascending</a></li>
+<li><a href="equipment.html"><span class="ico i-bag"></span>Equipment and rarities</a></li>
+<li><a href="designs.html"><span class="ico i-power"></span>All item designs</a></li>
+<li><a href="crafting.html" aria-current="page"><span class="ico i-forge"></span>Crafting and forging</a></li>
+<li><a href="goods.html"><span class="ico i-shard-0"></span>Materials and potions</a></li>
+<li><a href="talents.html"><span class="ico i-trophy"></span>Talents and the codex</a></li>
+<li><a href="monsters.html"><span class="ico i-perk-slayer"></span>All monsters</a></li>
+<li><a href="stages.html"><span class="ico i-skull"></span>Stages and bosses</a></li>
+<li><a href="trading.html"><span class="ico i-gavel"></span>Market and trading</a></li>
+<li><a href="node.html"><span class="ico i-node"></span>Running a node</a></li>
+<li><a href="signers.html"><span class="ico i-validator"></span>Signers and voting</a></li>
+<li><a href="chain.html"><span class="ico i-chain"></span>How the chain works</a></li>
+<li><a href="security.html"><span class="ico i-lock"></span>Security and its limits</a></li>
 </ul>
 </nav>
 </div>

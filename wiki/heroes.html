@@ -10,6 +10,7 @@
 <link rel="icon" href="../art/icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="../figures.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -20,19 +21,34 @@
 </nav>
 <div class="wiki">
 <main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<div class="scene" data-gen="scene-heroes"><img src="../art/realm_12.png" alt="" width="1024" height="256"></div>
 <h1>Heroes and ranks</h1>
 <p>There are <span data-gen="hero_kinds">204</span> heroes. Each can use one kind of weapon and gives the whole party one perk. Your party has up to <span data-gen="party">4</span> heroes and your guild hall holds <span data-gen="roster">60</span>.</p>
 <p>See them all on the page <a href="roster.html">All heroes</a>.</p>
+<div class="lineup" role="img" aria-label="Berserker, Seraph, Samurai, Dragonkin and Valkyrie"><span class="big big-berserker"></span><span class="big big-seraph"></span><span class="big big-samurai"></span><span class="big big-dragonkin"></span><span class="big big-valkyrie"></span></div>
 <h2>What the perks do</h2>
-<ul>
-<li><strong>Party power</strong> raises the power of the whole party.</li>
-<li><strong>Gold</strong> and <strong>experience</strong> raise what a hunt pays.</li>
-<li><strong>Drops</strong> makes a hunt count as more kills when gear is rolled.</li>
-<li><strong>Boss chance</strong> adds half of its number, in percentage points, to your chance against a boss.</li>
+<ul class="perks">
+<li><span class="ico i-perk-might"></span><strong>Party power</strong> raises the power of the whole party.</li>
+<li><span class="ico i-perk-fortune"></span><strong>Gold</strong> raises the gold a hunt pays.</li>
+<li><span class="ico i-perk-wisdom"></span><strong>Experience</strong> raises the experience a hunt pays.</li>
+<li><span class="ico i-perk-luck"></span><strong>Drops</strong> makes a hunt count as more kills when gear is rolled.</li>
+<li><span class="ico i-perk-slayer"></span><strong>Boss chance</strong> adds half of its number, in percentage points, to your chance against a boss.</li>
 </ul>
 <p>Perks of the same kind add up.</p>
 <h2>Ranks</h2>
 <p>Rank decides a hero's base power, highest level and perk. A hero of any kind can have any rank.</p>
+<p>The bright part of a bar is the power at level 1. The whole bar, and its number, is the power at the highest level.</p>
+<ol class="ranks" data-gen="fig_ranks">
+<li><span class="badge r-0" role="img" aria-label="Rank F"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-0" x="0.000%" width="0.399%" height="100%"/><rect class="fill-rank-0 soft" x="0.399%" width="0.718%" height="100%"/></svg><b>14</b></li>
+<li><span class="badge r-1" role="img" aria-label="Rank E"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-1" x="0.000%" width="0.559%" height="100%"/><rect class="fill-rank-1 soft" x="0.559%" width="1.596%" height="100%"/></svg><b>27</b></li>
+<li><span class="badge r-2" role="img" aria-label="Rank D"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-2" x="0.000%" width="0.798%" height="100%"/><rect class="fill-rank-2 soft" x="0.798%" width="3.113%" height="100%"/></svg><b>49</b></li>
+<li><span class="badge r-3" role="img" aria-label="Rank C"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-3" x="0.000%" width="1.197%" height="100%"/><rect class="fill-rank-3 soft" x="1.197%" width="5.826%" height="100%"/></svg><b>88</b></li>
+<li><span class="badge r-4" role="img" aria-label="Rank B"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-4" x="0.000%" width="1.756%" height="100%"/><rect class="fill-rank-4 soft" x="1.756%" width="10.295%" height="100%"/></svg><b>151</b></li>
+<li><span class="badge r-5" role="img" aria-label="Rank A"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-5" x="0.000%" width="2.634%" height="100%"/><rect class="fill-rank-5 soft" x="2.634%" width="18.117%" height="100%"/></svg><b>260</b></li>
+<li><span class="badge r-6" role="img" aria-label="Rank S"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-6" x="0.000%" width="3.990%" height="100%"/><rect class="fill-rank-6 soft" x="3.990%" width="31.524%" height="100%"/></svg><b>445</b></li>
+<li><span class="badge r-7" role="img" aria-label="Rank SS"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-7" x="0.000%" width="5.986%" height="100%"/><rect class="fill-rank-7 soft" x="5.986%" width="53.232%" height="100%"/></svg><b>742</b></li>
+<li><span class="badge r-8" role="img" aria-label="Rank SSS"></span><svg class="meter" width="100%" height="32" aria-hidden="true"><rect class="fill-rank-8" x="0.000%" width="9.178%" height="100%"/><rect class="fill-rank-8 soft" x="9.178%" width="90.822%" height="100%"/></svg><b>1,253</b></li>
+</ol>
 <div class="scroll" tabindex="0" role="region" aria-label="Ranks"><table class="num"><thead><tr><th scope="col">Rank</th><th scope="col">Power at level 1</th><th scope="col">Highest level</th><th scope="col">Power at highest level</th><th scope="col">Party power perk</th><th scope="col">Other perks</th></tr></thead><tbody data-gen="rank_table">
 <tr><th scope="row"><span class="rank-0">F</span></th><td>5</td><td>20</td><td>14</td><td>2%</td><td>4%</td></tr>
 <tr><th scope="row"><span class="rank-1">E</span></th><td>7</td><td>30</td><td>27</td><td>3%</td><td>6%</td></tr>
@@ -51,23 +67,23 @@
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-heroes">
-<li><a href="index.html">Wiki home</a></li>
-<li><a href="start.html">Getting started</a></li>
-<li><a href="heroes.html" aria-current="page">Heroes and ranks</a></li>
-<li><a href="roster.html">All heroes</a></li>
-<li><a href="summoning.html">Summoning and ascending</a></li>
-<li><a href="equipment.html">Equipment and rarities</a></li>
-<li><a href="designs.html">All item designs</a></li>
-<li><a href="crafting.html">Crafting and forging</a></li>
-<li><a href="goods.html">Materials and potions</a></li>
-<li><a href="talents.html">Talents and the codex</a></li>
-<li><a href="monsters.html">All monsters</a></li>
-<li><a href="stages.html">Stages and bosses</a></li>
-<li><a href="trading.html">Market and trading</a></li>
-<li><a href="node.html">Running a node</a></li>
-<li><a href="signers.html">Signers and voting</a></li>
-<li><a href="chain.html">How the chain works</a></li>
-<li><a href="security.html">Security and its limits</a></li>
+<li><a href="index.html"><span class="ico i-xp"></span>Wiki home</a></li>
+<li><a href="start.html"><span class="ico i-check"></span>Getting started</a></li>
+<li><a href="heroes.html" aria-current="page"><span class="ico i-heroes"></span>Heroes and ranks</a></li>
+<li><a href="roster.html"><span class="ico i-perk-might"></span>All heroes</a></li>
+<li><a href="summoning.html"><span class="ico i-summon"></span>Summoning and ascending</a></li>
+<li><a href="equipment.html"><span class="ico i-bag"></span>Equipment and rarities</a></li>
+<li><a href="designs.html"><span class="ico i-power"></span>All item designs</a></li>
+<li><a href="crafting.html"><span class="ico i-forge"></span>Crafting and forging</a></li>
+<li><a href="goods.html"><span class="ico i-shard-0"></span>Materials and potions</a></li>
+<li><a href="talents.html"><span class="ico i-trophy"></span>Talents and the codex</a></li>
+<li><a href="monsters.html"><span class="ico i-perk-slayer"></span>All monsters</a></li>
+<li><a href="stages.html"><span class="ico i-skull"></span>Stages and bosses</a></li>
+<li><a href="trading.html"><span class="ico i-gavel"></span>Market and trading</a></li>
+<li><a href="node.html"><span class="ico i-node"></span>Running a node</a></li>
+<li><a href="signers.html"><span class="ico i-validator"></span>Signers and voting</a></li>
+<li><a href="chain.html"><span class="ico i-chain"></span>How the chain works</a></li>
+<li><a href="security.html"><span class="ico i-lock"></span>Security and its limits</a></li>
 </ul>
 </nav>
 </div>

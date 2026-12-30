@@ -10,6 +10,7 @@
 <link rel="icon" href="../art/icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="../figures.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -20,9 +21,16 @@
 </nav>
 <div class="wiki">
 <main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<div class="scene" data-gen="scene-signers"><img src="../art/realm_4.png" alt="" width="1024" height="256"></div>
 <h1>Signers and voting</h1>
 <p>Signers are the players whose nodes make and sign blocks. They are invited, and each has one vote. Everyone else still checks every block.</p>
 <h2>Set up the signers</h2>
+<ol class="flow">
+<li><span class="ico i-trophy"></span><b>Found</b>You start the realm and sign alone.</li>
+<li><span class="ico i-heroes"></span><b>Invite</b>Better six players than three.</li>
+<li><span class="ico i-coin"></span><b>Stake</b>Each puts in <span data-gen="min_stake">1,000</span> gold.</li>
+<li><span class="ico i-validator"></span><b>Sign together</b>It starts once <span data-gen="min_seats">4</span> are ready.</li>
+</ol>
 <ol>
 <li>Found the realm. Have at least three others join, better six, and make sure each has <span data-gen="min_stake">1,000</span> gold.</li>
 <li>Invite each one by name in the Realm tab, or with <code>skyechain-node --invite NAME</code>.</li>
@@ -32,6 +40,12 @@
 <p class="warn">Until then the founder signs alone. The realm is only as honest as its founder, who could also see loot rolls early.</p>
 <h2>How a vote passes</h2>
 <p>Signers vote on three things: invite a player, remove a signer, or open staking to everyone. A motion passes when more than two thirds of the signers agree. The same share must be online to make blocks.</p>
+<ul class="counts" data-gen="fig_seats">
+<li><span class="seats" aria-hidden="true"><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator away"></span></span><span>3 of 4 must sign, 1 may be away</span></li>
+<li><span class="seats" aria-hidden="true"><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator away"></span></span><span>4 of 5 must sign, 1 may be away</span></li>
+<li><span class="seats" aria-hidden="true"><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator away"></span><span class="ico i-validator away"></span></span><span>5 of 7 must sign, 2 may be away</span></li>
+<li><span class="seats" aria-hidden="true"><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator"></span><span class="ico i-validator away"></span><span class="ico i-validator away"></span><span class="ico i-validator away"></span></span><span>7 of 10 must sign, 3 may be away</span></li>
+</ul>
 <div class="scroll" tabindex="0" role="region" aria-label="Votes needed"><table class="num"><thead><tr><th scope="col">Signers</th><th scope="col">Must agree or be online</th><th scope="col">May be away</th></tr></thead><tbody data-gen="votes">
 <tr><th scope="row">1</th><td>1</td><td>0</td></tr>
 <tr><th scope="row">4</th><td>3</td><td>1</td></tr>
@@ -58,23 +72,23 @@
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-signers">
-<li><a href="index.html">Wiki home</a></li>
-<li><a href="start.html">Getting started</a></li>
-<li><a href="heroes.html">Heroes and ranks</a></li>
-<li><a href="roster.html">All heroes</a></li>
-<li><a href="summoning.html">Summoning and ascending</a></li>
-<li><a href="equipment.html">Equipment and rarities</a></li>
-<li><a href="designs.html">All item designs</a></li>
-<li><a href="crafting.html">Crafting and forging</a></li>
-<li><a href="goods.html">Materials and potions</a></li>
-<li><a href="talents.html">Talents and the codex</a></li>
-<li><a href="monsters.html">All monsters</a></li>
-<li><a href="stages.html">Stages and bosses</a></li>
-<li><a href="trading.html">Market and trading</a></li>
-<li><a href="node.html">Running a node</a></li>
-<li><a href="signers.html" aria-current="page">Signers and voting</a></li>
-<li><a href="chain.html">How the chain works</a></li>
-<li><a href="security.html">Security and its limits</a></li>
+<li><a href="index.html"><span class="ico i-xp"></span>Wiki home</a></li>
+<li><a href="start.html"><span class="ico i-check"></span>Getting started</a></li>
+<li><a href="heroes.html"><span class="ico i-heroes"></span>Heroes and ranks</a></li>
+<li><a href="roster.html"><span class="ico i-perk-might"></span>All heroes</a></li>
+<li><a href="summoning.html"><span class="ico i-summon"></span>Summoning and ascending</a></li>
+<li><a href="equipment.html"><span class="ico i-bag"></span>Equipment and rarities</a></li>
+<li><a href="designs.html"><span class="ico i-power"></span>All item designs</a></li>
+<li><a href="crafting.html"><span class="ico i-forge"></span>Crafting and forging</a></li>
+<li><a href="goods.html"><span class="ico i-shard-0"></span>Materials and potions</a></li>
+<li><a href="talents.html"><span class="ico i-trophy"></span>Talents and the codex</a></li>
+<li><a href="monsters.html"><span class="ico i-perk-slayer"></span>All monsters</a></li>
+<li><a href="stages.html"><span class="ico i-skull"></span>Stages and bosses</a></li>
+<li><a href="trading.html"><span class="ico i-gavel"></span>Market and trading</a></li>
+<li><a href="node.html"><span class="ico i-node"></span>Running a node</a></li>
+<li><a href="signers.html" aria-current="page"><span class="ico i-validator"></span>Signers and voting</a></li>
+<li><a href="chain.html"><span class="ico i-chain"></span>How the chain works</a></li>
+<li><a href="security.html"><span class="ico i-lock"></span>Security and its limits</a></li>
 </ul>
 </nav>
 </div>

@@ -10,6 +10,7 @@
 <link rel="icon" href="../art/icon.png">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="../figures.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
@@ -20,10 +21,22 @@
 </nav>
 <div class="wiki">
 <main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<div class="scene" data-gen="scene-summoning"><img src="../art/realm_17.png" alt="" width="1024" height="256"></div>
 <h1>Summoning and ascending</h1>
 <h2>Summon a hero</h2>
 <p>One summon costs <span data-gen="summon_cost">800</span> gold. Free tickets from bosses are used first. You can summon up to <span data-gen="max_summon">10</span> at once, as long as your guild hall has room for all of them (<span data-gen="roster">60</span> places).</p>
 <p>Each of the <span data-gen="hero_kinds">204</span> heroes is equally likely. The rank is rolled on its own:</p>
+<div class="mosaic"><p>1,000 summons, on average</p><div data-gen="fig_summons"><svg class="tiles" viewBox="0 0 50 20" aria-hidden="true"><rect class="fill-rank-0" x="0" y="0" width="50" height="1"/><rect class="fill-rank-0" x="0" y="1" width="50" height="1"/><rect class="fill-rank-0" x="0" y="2" width="50" height="1"/><rect class="fill-rank-0" x="0" y="3" width="50" height="1"/><rect class="fill-rank-0" x="0" y="4" width="50" height="1"/><rect class="fill-rank-0" x="0" y="5" width="50" height="1"/><rect class="fill-rank-0" x="0" y="6" width="50" height="1"/><rect class="fill-rank-0" x="0" y="7" width="10" height="1"/><rect class="fill-rank-1" x="10" y="7" width="40" height="1"/><rect class="fill-rank-1" x="0" y="8" width="50" height="1"/><rect class="fill-rank-1" x="0" y="9" width="50" height="1"/><rect class="fill-rank-1" x="0" y="10" width="50" height="1"/><rect class="fill-rank-1" x="0" y="11" width="50" height="1"/><rect class="fill-rank-1" x="0" y="12" width="40" height="1"/><rect class="fill-rank-2" x="40" y="12" width="10" height="1"/><rect class="fill-rank-2" x="0" y="13" width="50" height="1"/><rect class="fill-rank-2" x="0" y="14" width="50" height="1"/><rect class="fill-rank-2" x="0" y="15" width="50" height="1"/><rect class="fill-rank-2" x="0" y="16" width="30" height="1"/><rect class="fill-rank-3" x="30" y="16" width="20" height="1"/><rect class="fill-rank-3" x="0" y="17" width="50" height="1"/><rect class="fill-rank-3" x="0" y="18" width="40" height="1"/><rect class="fill-rank-4" x="40" y="18" width="10" height="1"/><rect class="fill-rank-4" x="0" y="19" width="35" height="1"/><rect class="fill-rank-5" x="35" y="19" width="13" height="1"/><rect class="fill-rank-6" x="48" y="19" width="2" height="1"/><path d="M1 0V20M2 0V20M3 0V20M4 0V20M5 0V20M6 0V20M7 0V20M8 0V20M9 0V20M10 0V20M11 0V20M12 0V20M13 0V20M14 0V20M15 0V20M16 0V20M17 0V20M18 0V20M19 0V20M20 0V20M21 0V20M22 0V20M23 0V20M24 0V20M25 0V20M26 0V20M27 0V20M28 0V20M29 0V20M30 0V20M31 0V20M32 0V20M33 0V20M34 0V20M35 0V20M36 0V20M37 0V20M38 0V20M39 0V20M40 0V20M41 0V20M42 0V20M43 0V20M44 0V20M45 0V20M46 0V20M47 0V20M48 0V20M49 0V20M0 1H50M0 2H50M0 3H50M0 4H50M0 5H50M0 6H50M0 7H50M0 8H50M0 9H50M0 10H50M0 11H50M0 12H50M0 13H50M0 14H50M0 15H50M0 16H50M0 17H50M0 18H50M0 19H50"/></svg></div><ul class="key" data-gen="fig_summons_key">
+<li><span class="badge r-0" role="img" aria-label="Rank F"></span><b>360</b></li>
+<li><span class="badge r-1" role="img" aria-label="Rank E"></span><b>280</b></li>
+<li><span class="badge r-2" role="img" aria-label="Rank D"></span><b>190</b></li>
+<li><span class="badge r-3" role="img" aria-label="Rank C"></span><b>110</b></li>
+<li><span class="badge r-4" role="img" aria-label="Rank B"></span><b>45</b></li>
+<li><span class="badge r-5" role="img" aria-label="Rank A"></span><b>13</b></li>
+<li><span class="badge r-6" role="img" aria-label="Rank S"></span><b>2</b></li>
+<li><span class="badge r-7" role="img" aria-label="Rank SS"></span><b>1 in 3,333</b></li>
+<li><span class="badge r-8" role="img" aria-label="Rank SSS"></span><b>1 in 20,000</b></li>
+</ul></div>
 <div class="scroll" tabindex="0" role="region" aria-label="Summon chances"><table class="num"><thead><tr><th scope="col">Rank</th><th scope="col">Chance</th><th scope="col">About</th></tr></thead><tbody data-gen="summon_odds">
 <tr><th scope="row"><span class="rank-0">F</span></th><td>36%</td><td>1 in 3</td></tr>
 <tr><th scope="row"><span class="rank-1">E</span></th><td>28%</td><td>1 in 4</td></tr>
@@ -38,8 +51,25 @@
 <p>You see the result about <span data-gen="settle_seconds">40</span> seconds later, because the roll uses a random number that does not exist yet when you pay. See <a href="chain.html">How the chain works</a>.</p>
 <h2>Combine three heroes into a higher rank</h2>
 <p>The game calls this ascending. Choose the hero you want to raise and two others of the same rank. The two others are used up, and their experience goes to the hero you keep. It always works.</p>
+<div class="merge" role="img" aria-label="Three heroes of rank D become one hero of rank C">
+<span class="face"><img class="portrait" src="../art/portrait_samurai.png" alt="" width="96" height="96"><span class="badge r-2"></span></span><span class="face"><img class="portrait" src="../art/portrait_dragonkin.png" alt="" width="96" height="96"><span class="badge r-2"></span></span><span class="face"><img class="portrait" src="../art/portrait_brudek.png" alt="" width="96" height="96"><span class="badge r-2"></span></span>
+<span class="ico i-arrow"></span>
+<span class="face"><img class="portrait" src="../art/portrait_samurai.png" alt="" width="96" height="96"><span class="badge r-3"></span></span>
+</div>
+<p>Three become one at every step, so a high rank built only from rank F takes this many of them:</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Rank F heroes needed for one hero of each rank"><ol class="cols stairs" data-gen="fig_ascend">
+<li><span>1</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-0" y="88.89%" width="100%" height="11.11%"/></svg><b><span class="badge r-0" role="img" aria-label="Rank F"></span></b></li>
+<li><span>3</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-1" y="77.78%" width="100%" height="22.22%"/></svg><b><span class="badge r-1" role="img" aria-label="Rank E"></span></b></li>
+<li><span>9</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-2" y="66.67%" width="100%" height="33.33%"/></svg><b><span class="badge r-2" role="img" aria-label="Rank D"></span></b></li>
+<li><span>27</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-3" y="55.56%" width="100%" height="44.44%"/></svg><b><span class="badge r-3" role="img" aria-label="Rank C"></span></b></li>
+<li><span>81</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-4" y="44.44%" width="100%" height="55.56%"/></svg><b><span class="badge r-4" role="img" aria-label="Rank B"></span></b></li>
+<li><span>243</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-5" y="33.33%" width="100%" height="66.67%"/></svg><b><span class="badge r-5" role="img" aria-label="Rank A"></span></b></li>
+<li><span>729</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-6" y="22.22%" width="100%" height="77.78%"/></svg><b><span class="badge r-6" role="img" aria-label="Rank S"></span></b></li>
+<li><span>2,187</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-7" y="11.11%" width="100%" height="88.89%"/></svg><b><span class="badge r-7" role="img" aria-label="Rank SS"></span></b></li>
+<li><span>6,561</span><svg width="100%" height="160" aria-hidden="true"><rect class="fill-rank-8" y="0.00%" width="100%" height="100.00%"/></svg><b><span class="badge r-8" role="img" aria-label="Rank SSS"></span></b></li>
+</ol></div>
 <p>From rank <span data-gen="kin_from">A</span> upwards, at least one of the two must wield the same weapon as the hero you raise.</p>
-<div class="scroll" tabindex="0" role="region" aria-label="Ascending and sacrificing"><table class="num"><thead><tr><th scope="col">Rank</th><th scope="col">Becomes</th><th scope="col">Gold</th><th scope="col">Needs the same character</th><th scope="col">Experience if sacrificed</th></tr></thead><tbody data-gen="ascend">
+<div class="scroll" tabindex="0" role="region" aria-label="Ascending and sacrificing"><table class="num"><thead><tr><th scope="col">Rank</th><th scope="col">Becomes</th><th scope="col">Gold</th><th scope="col">Needs the same weapon</th><th scope="col">Experience if sacrificed</th></tr></thead><tbody data-gen="ascend">
 <tr><th scope="row"><span class="rank-0">F</span></th><td>E</td><td>60</td><td>No</td><td>150</td></tr>
 <tr><th scope="row"><span class="rank-1">E</span></th><td>D</td><td>300</td><td>No</td><td>450</td></tr>
 <tr><th scope="row"><span class="rank-2">D</span></th><td>C</td><td>1,500</td><td>No</td><td>1,350</td></tr>
@@ -61,23 +91,23 @@
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-summoning">
-<li><a href="index.html">Wiki home</a></li>
-<li><a href="start.html">Getting started</a></li>
-<li><a href="heroes.html">Heroes and ranks</a></li>
-<li><a href="roster.html">All heroes</a></li>
-<li><a href="summoning.html" aria-current="page">Summoning and ascending</a></li>
-<li><a href="equipment.html">Equipment and rarities</a></li>
-<li><a href="designs.html">All item designs</a></li>
-<li><a href="crafting.html">Crafting and forging</a></li>
-<li><a href="goods.html">Materials and potions</a></li>
-<li><a href="talents.html">Talents and the codex</a></li>
-<li><a href="monsters.html">All monsters</a></li>
-<li><a href="stages.html">Stages and bosses</a></li>
-<li><a href="trading.html">Market and trading</a></li>
-<li><a href="node.html">Running a node</a></li>
-<li><a href="signers.html">Signers and voting</a></li>
-<li><a href="chain.html">How the chain works</a></li>
-<li><a href="security.html">Security and its limits</a></li>
+<li><a href="index.html"><span class="ico i-xp"></span>Wiki home</a></li>
+<li><a href="start.html"><span class="ico i-check"></span>Getting started</a></li>
+<li><a href="heroes.html"><span class="ico i-heroes"></span>Heroes and ranks</a></li>
+<li><a href="roster.html"><span class="ico i-perk-might"></span>All heroes</a></li>
+<li><a href="summoning.html" aria-current="page"><span class="ico i-summon"></span>Summoning and ascending</a></li>
+<li><a href="equipment.html"><span class="ico i-bag"></span>Equipment and rarities</a></li>
+<li><a href="designs.html"><span class="ico i-power"></span>All item designs</a></li>
+<li><a href="crafting.html"><span class="ico i-forge"></span>Crafting and forging</a></li>
+<li><a href="goods.html"><span class="ico i-shard-0"></span>Materials and potions</a></li>
+<li><a href="talents.html"><span class="ico i-trophy"></span>Talents and the codex</a></li>
+<li><a href="monsters.html"><span class="ico i-perk-slayer"></span>All monsters</a></li>
+<li><a href="stages.html"><span class="ico i-skull"></span>Stages and bosses</a></li>
+<li><a href="trading.html"><span class="ico i-gavel"></span>Market and trading</a></li>
+<li><a href="node.html"><span class="ico i-node"></span>Running a node</a></li>
+<li><a href="signers.html"><span class="ico i-validator"></span>Signers and voting</a></li>
+<li><a href="chain.html"><span class="ico i-chain"></span>How the chain works</a></li>
+<li><a href="security.html"><span class="ico i-lock"></span>Security and its limits</a></li>
 </ul>
 </nav>
 </div>
