@@ -155,3 +155,7 @@ span.portrait { background-image: url(art/portraits.png); background-size: 288px
   .strip button { display: none; }
   .button:active, button:active { transform: none; }
 }
+@media (max-width: 380px) {
+  .bar { gap: 0; }
+  .bar a { padding: 0 6px; }
+}
