@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security and its limits | Skyechain Heroes wiki</title>
+<meta name="description" content="What the design protects against, and what it cannot promise.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>Security and its limits</h1>
+<p class="warn">Malachite, the consensus library, is alpha software. Neither it nor this game's code has had an outside security audit.</p>
+<h2>What the design protects against</h2>
+<ul>
+<li><strong>Edited clients.</strong> The network works out your progress. A changed game can ask for more, but other nodes refuse it.</li>
+<li><strong>Spending someone else's gold.</strong> Every action needs the owner's signature.</li>
+<li><strong>Mass accounts.</strong> Each account and each hunted second costs computing work.</li>
+<li><strong>Signing twice.</strong> It can be proven, and costs <span data-gen="slash">50</span>% of the stake.</li>
+</ul>
+<h2>What it cannot promise</h2>
+<h3>Signers</h3>
+<ul>
+<li>The founder signs alone until <span data-gen="min_seats">4</span> signers are ready. Until then the realm is only as honest as its founder, who could also foresee loot rolls.</li>
+<li>Signers with one third of the votes can halt the realm. Signers with more than two thirds can rewrite it.</li>
+<li>If a signer leaves or is voted out within two minutes of another dropping offline, the realm can pause until the missing ones come back. The same can happen if players waiting for a seat switch off in the last three minutes before <span data-gen="min_seats">4</span> are ready.</li>
+<li>Opening staking hands the vote to whoever holds the most gold.</li>
+<li>A block's maker can skip its turn to dodge an unlucky roll. More than three separate occasions in a day cost the seat until the others invite them again. This limits the cheat and does not end it: an outage counts as one occasion, however many turns pass.</li>
+<li>At most one seat a day is lost this way, and never one of the last <span data-gen="min_seats">4</span>. A realm with only that many signers, or with open staking, is not protected.</li>
+<li>An honest signer whose connection drops four times in a day can lose the seat too.</li>
+</ul>
+<h3>Joining</h3>
+<ul>
+<li>You trust the join code, so get it from someone you trust. The host cannot change the starting state, but more than 1/3 of the signers named by the code could do it together, even after they left. Ask for a fresh code.</li>
+<li>A code from the time the founder signed alone rests on the founder.</li>
+<li>The player you join through vouches for you, so a flood of fake sign-ups does not hold you up. If several of their guests cheated, or they have not registered themselves, a flood can still delay you. Players who are already in are not affected.</li>
+</ul>
+<h3>Your own computer</h3>
+<ul>
+<li>Malware on your PC can steal a wallet that has no passphrase.</li>
+<li>Nobody can restore a lost <code>wallet.key</code> or a forgotten passphrase.</li>
+<li>Two running copies of one staking folder can sign twice, which burns <span data-gen="slash">50</span>% of the stake.</li>
+</ul>
+<h3>The block explorer</h3>
+<ul>
+<li>It shows what one node reports. If that node lies or is behind, so is the page.</li>
+<li>If you open its port to the internet, anyone can read it and send it many requests.</li>
+</ul>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-security">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html">Market and trading</a></li>
+<li><a href="node.html">Running a node</a></li>
+<li><a href="signers.html">Signers and voting</a></li>
+<li><a href="chain.html">How the chain works</a></li>
+<li><a href="security.html" aria-current="page">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crafting and forging | Skyechain Heroes wiki</title>
+<meta name="description" content="Costs and odds for crafting, forging and upgrading gear.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>Crafting and forging</h1>
+<h2>Craft an item</h2>
+<p>You choose the type and the set. The quality you pay for sets the odds of each rarity. The item's level is your highest open stage.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Crafting costs and odds"><table class="num"><thead><tr data-gen="rarity_columns"><th scope="col">Quality</th><th scope="col">Shards</th><th scope="col">Gold</th><th scope="col">Materials</th><th scope="col" class="rarity-0">Common</th><th scope="col" class="rarity-1">Uncommon</th><th scope="col" class="rarity-2">Rare</th><th scope="col" class="rarity-3">Epic</th><th scope="col" class="rarity-4">Legendary</th><th scope="col" class="rarity-5">Mythic</th></tr></thead><tbody data-gen="craft_cost">
+<tr><th scope="row">Simple</th><td>30</td><td>20</td><td>None</td><td>45%</td><td>35%</td><td>15%</td><td>4.5%</td><td>0.48%</td><td>0.02%</td></tr>
+<tr><th scope="row">Fine</th><td>120</td><td>120</td><td>4 rare</td><td>None</td><td>45%</td><td>38%</td><td>14.5%</td><td>2.4%</td><td>0.1%</td></tr>
+<tr><th scope="row">Masterwork</th><td>500</td><td>600</td><td>2 boss</td><td>None</td><td>None</td><td>50%</td><td>38%</td><td>11%</td><td>1%</td></tr>
+</tbody></table></div>
+<p>Shards must be from the set you craft for. The design is that of the last realm of the set on the way to your highest open stage, and the <a href="goods.html">materials</a> come from that realm too.</p>
+<h2>Where shards come from</h2>
+<ul>
+<li>One shard for every <span data-gen="kills_per_shard">10</span> kills in a realm of that set, counted per claim.</li>
+<li><span data-gen="boss_shards">20</span> shards for beating a boss there.</li>
+<li>Salvaging gear of that set.</li>
+</ul>
+<h2>Forge three into one</h2>
+<p>Melt three items of one rarity into one of the next. It always works. The new type comes from one of the three at random, and so does the set. The level is their average, rounded up. Upgrades on the melted items are lost.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Forging"><table class="num"><thead><tr><th scope="col">Three of</th><th scope="col">Become one</th><th scope="col">Gold</th></tr></thead><tbody data-gen="forge">
+<tr><th scope="row"><span class="rarity-0">Common</span></th><td>Uncommon</td><td>10</td></tr>
+<tr><th scope="row"><span class="rarity-1">Uncommon</span></th><td>Rare</td><td>40</td></tr>
+<tr><th scope="row"><span class="rarity-2">Rare</span></th><td>Epic</td><td>90</td></tr>
+<tr><th scope="row"><span class="rarity-3">Epic</span></th><td>Legendary</td><td>160</td></tr>
+<tr><th scope="row"><span class="rarity-4">Legendary</span></th><td>Mythic</td><td>250</td></tr>
+</tbody></table></div>
+<h2>Upgrade an item</h2>
+<p>Each upgrade adds <span data-gen="plus_pct">8</span>% of the item's found power, up to +<span data-gen="max_plus">10</span>. It always works and costs shards of the item's set.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Upgrade costs"><table class="num"><thead><tr><th scope="col">Rarity</th><th scope="col">Shards for +1</th><th scope="col">Gold for +1</th><th scope="col">Shards from 0 to the top</th><th scope="col">Gold from 0 to the top</th></tr></thead><tbody data-gen="upgrade">
+<tr><th scope="row"><span class="rarity-0">Common</span></th><td>4</td><td>20</td><td>220</td><td>1,100</td></tr>
+<tr><th scope="row"><span class="rarity-1">Uncommon</span></th><td>8</td><td>40</td><td>440</td><td>2,200</td></tr>
+<tr><th scope="row"><span class="rarity-2">Rare</span></th><td>12</td><td>60</td><td>660</td><td>3,300</td></tr>
+<tr><th scope="row"><span class="rarity-3">Epic</span></th><td>16</td><td>80</td><td>880</td><td>4,400</td></tr>
+<tr><th scope="row"><span class="rarity-4">Legendary</span></th><td>20</td><td>100</td><td>1,100</td><td>5,500</td></tr>
+<tr><th scope="row"><span class="rarity-5">Mythic</span></th><td>24</td><td>120</td><td>1,320</td><td>6,600</td></tr>
+</tbody></table></div>
+<p>Crafted and forged items arrive about <span data-gen="settle_seconds">40</span> seconds after you pay. Upgrades are instant once they are in a block.</p>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-crafting">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html" aria-current="page">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html">Market and trading</a></li>
+<li><a href="node.html">Running a node</a></li>
+<li><a href="signers.html">Signers and voting</a></li>
+<li><a href="chain.html">How the chain works</a></li>
+<li><a href="security.html">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

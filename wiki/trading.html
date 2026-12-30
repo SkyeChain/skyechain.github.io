@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market and trading | Skyechain Heroes wiki</title>
+<meta name="description" content="Auctions, direct offers, fees and where gold comes from.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>Market and trading</h1>
+<p>Items and heroes are traded for game gold. The chain holds what you sell and what you bid until the deal is done, so neither side can back out halfway.</p>
+<h2>Auctions</h2>
+<ul>
+<li>You set a starting price and, if you like, a price to buy at once.</li>
+<li>The game offers <span data-gen="auction_hours">1, 8, 24, 48</span> hours. The rules allow <span data-gen="auction_min">5</span> minutes to <span data-gen="auction_max">48</span> hours.</li>
+<li>A new bid must be more than 5% above the last one. The player who is outbid gets the gold back at once.</li>
+<li>A bid in the last <span data-gen="snipe">60</span> seconds moves the end to <span data-gen="snipe">60</span> seconds after that bid.</li>
+<li><span data-gen="tax">5</span>% of the sale price is burned. The seller gets the rest.</li>
+<li>You can cancel only while nobody has bid. An auction without bids returns the item.</li>
+</ul>
+<h2>Direct offers</h2>
+<ul>
+<li>Offer up to <span data-gen="offer_items">8</span> things and gold for up to <span data-gen="offer_items">8</span> things and gold.</li>
+<li>Name one player, or leave it open for the first who accepts.</li>
+<li>Your side is held until the offer is accepted, withdrawn, or <span data-gen="offer_hours">24</span> hours have passed.</li>
+<li>Both sides change hands in the same step. There is no sale tax.</li>
+</ul>
+<p>You can also send gold to a player. That cannot be taken back.</p>
+<h2>What cannot be traded</h2>
+<p>Your first three heroes, heroes in the party, heroes with gear on, and items a hero is wearing.</p>
+<h2>Where gold comes from and goes</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Gold made and burned"><table><thead><tr><th scope="col">New gold is made by</th><th scope="col">Gold is burned by</th></tr></thead><tbody>
+<tr><td>Hunting</td><td>Summoning, ascending, crafting, forging and upgrading</td></tr>
+<tr><td>Selling to the vendor</td><td>The <span data-gen="tax">5</span>% tax on auctions</td></tr>
+<tr><td>Each block, <span data-gen="reward">2</span> gold for its maker</td><td>Half the stake of a signer who signs twice</td></tr>
+<tr><td>Joining, <span data-gen="start_gold">25</span> gold</td><td></td></tr>
+</tbody></table></div>
+<p>The <span data-gen="fee">1</span> gold action fee is not burned. It goes to the block's maker. There can never be more than <span data-gen="max_gold">1,000,000,000,000</span> gold. Gold is a game currency, and this project makes no claim that it is worth anything outside the game.</p>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-trading">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html" aria-current="page">Market and trading</a></li>
+<li><a href="node.html">Running a node</a></li>
+<li><a href="signers.html">Signers and voting</a></li>
+<li><a href="chain.html">How the chain works</a></li>
+<li><a href="security.html">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signers and voting | Skyechain Heroes wiki</title>
+<meta name="description" content="Who makes blocks, how to invite signers, and what happens when they are away.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>Signers and voting</h1>
+<p>Signers are the players whose nodes make and sign blocks. They are invited, and each has one vote. Everyone else still checks every block.</p>
+<h2>Set up the signers</h2>
+<ol>
+<li>Found the realm. Have at least three others join, better six, and make sure each has <span data-gen="min_stake">1,000</span> gold.</li>
+<li>Invite each one by name in the Realm tab, or with <code>skyechain-node --invite NAME</code>.</li>
+<li>Each invited player stakes <span data-gen="min_stake">1,000</span> gold in the Realm tab, or with <code>--stake</code>.</li>
+<li>They wait until <span data-gen="min_seats">4</span> are ready with their game or node running. Then they all start together.</li>
+</ol>
+<p class="warn">Until then the founder signs alone. The realm is only as honest as its founder, who could also see loot rolls early.</p>
+<h2>How a vote passes</h2>
+<p>Signers vote on three things: invite a player, remove a signer, or open staking to everyone. A motion passes when more than two thirds of the signers agree. The same share must be online to make blocks.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Votes needed"><table class="num"><thead><tr><th scope="col">Signers</th><th scope="col">Must agree or be online</th><th scope="col">May be away</th></tr></thead><tbody data-gen="votes">
+<tr><th scope="row">1</th><td>1</td><td>0</td></tr>
+<tr><th scope="row">4</th><td>3</td><td>1</td></tr>
+<tr><th scope="row">5</th><td>4</td><td>1</td></tr>
+<tr><th scope="row">6</th><td>5</td><td>1</td></tr>
+<tr><th scope="row">7</th><td>5</td><td>2</td></tr>
+<tr><th scope="row">10</th><td>7</td><td>3</td></tr>
+</tbody></table></div>
+<p>One signer can support up to <span data-gen="motions">10</span> motions at a time and can take a vote back. There is room for <span data-gen="max_signers">50</span> signers.</p>
+<h2>What signers earn</h2>
+<p>The maker of each block gets its action fees and <span data-gen="reward">2</span> new gold. Signers take turns at random, and with one vote each they are equally likely to be next.</p>
+<h2>When a signer is away or cheats</h2>
+<ul>
+<li>After <span data-gen="jail_blocks">30</span> missed blocks in a row, about <span data-gen="jail_minutes">2</span> minutes, a signer rests. The game asks to return by itself when it is back.</li>
+<li>After <span data-gen="seat_days">7</span> days away, a signer no longer counts in votes until they return.</li>
+<li>If one third or more are away at once, no blocks are made and the realm pauses until enough are back.</li>
+<li>Signing two different blocks for one turn burns <span data-gen="slash">50</span>% of the stake and ends the seat. Coming back needs new keys and a new vote.</li>
+<li>Unstaked gold is paid out after <span data-gen="unbond_hours">48</span> hours. Cheating can still be proven for <span data-gen="evidence_hours">24</span> hours.</li>
+</ul>
+<h2>Choose signers who do not fail together</h2>
+<p>Pick people who do not share an owner, a host or a power socket. Several nodes on one machine count as one.</p>
+<h2>Open staking</h2>
+<p>The signers can vote to let anyone stake and sign. Votes then depend on the size of the stake, so the vote goes to whoever holds the most gold. This cannot be undone.</p>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-signers">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html">Market and trading</a></li>
+<li><a href="node.html">Running a node</a></li>
+<li><a href="signers.html" aria-current="page">Signers and voting</a></li>
+<li><a href="chain.html">How the chain works</a></li>
+<li><a href="security.html">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

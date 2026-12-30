@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyechain Heroes, an idle hero game above your task bar</title>
+<meta name="description" content="A pixel-art idle hero game in a strip above your task bar. No game server: every player runs a node of the game's own blockchain.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="art/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="strip.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="desk">
+<div class="pitch">
+<img src="art/logo.png" alt="Skyechain Heroes" width="660" height="180">
+<h1>An idle hero game that sits above your task bar</h1>
+<p>Four heroes hunt in a thin strip at the bottom of your screen while you do something else. There is no game server: every player runs a node of the game's own blockchain. It is free to download.</p>
+<p class="actions"><a class="button main" href="#download">Download the game</a> <a class="button" href="wiki/index.html">Read the wiki</a></p>
+</div>
+<div class="strip">
+<div role="img" aria-label="Mage, Ranger, Berserker and Knight running through the Verdant Vale">
+<div class="layer l0"></div><div class="layer l1"></div><div class="layer l2"></div><div class="layer l3"></div>
+<div class="party"><div class="hero h0"></div><div class="hero h1"></div><div class="hero h2"></div><div class="hero h3"></div></div>
+</div>
+<button type="button" hidden>Pause</button>
+</div>
+</header>
+<nav class="bar" aria-label="Site">
+<a class="home" href="index.html"><img src="art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="wiki/index.html">Wiki</a>
+<a href="index.html#download">Download</a>
+</nav>
+<main id="main">
+<section class="part">
+<h2>Your guild opens above the strip</h2>
+<p>Pick up to <span data-gen="party">4</span> heroes, dress them, and go back to work. They keep hunting for up to <span data-gen="hunt_hours">2</span> hours after you close the game.</p>
+<div class="crop whole"><img src="art/game_tab0_Party.png" width="1280" height="748" loading="lazy" alt="The Party screen: portraits of the guild's heroes with their ranks, one Knight's gear and power, and the battle strip below it."></div>
+</section>
+<section class="part alt pair">
+<h2 class="hidden">What you do in the game</h2>
+<div><h3>Summon heroes</h3><p>A summon costs <span data-gen="summon_cost">800</span> gold, or a ticket from a boss. The odds are on the screen.</p>
+<div class="crop"><img src="art/game_summoned13.png" width="1280" height="748" loading="lazy" alt="Ten summoned heroes on their cards above a round dais. The best ones glow in the colour of their rank."></div></div>
+<div><h3>Collect gear</h3><p>There are <span data-gen="designs">1,440</span> designs, each with its own picture and name.</p>
+<div class="crop"><img src="art/game_tab1_Bag.png" width="1280" height="748" loading="lazy" alt="The Bag screen: a grid of weapons, armor and charms coloured by rarity."></div></div>
+<div><h3>Craft what you miss</h3><p>Choose the type and the realm. Shards, materials and gold pay for it, luck picks the rarity. Brew what is left into potions, tomes and runes.</p>
+<div class="crop"><img src="art/game_craft_wait2.png" width="1280" height="748" loading="lazy" alt="The Craft screen: a hammer strikes glowing metal on an anvil, beside the item types and realm shards."></div></div>
+<div><h3>Trade with other guilds</h3><p>Auction heroes and items for game gold, or swap them directly. The chain holds both sides until it is done.</p>
+<div class="crop"><img src="art/game_tab6_Market.png" width="1280" height="748" loading="lazy" alt="The Market screen: a list of items and heroes for auction with bids and time left."></div></div>
+<div><h3>Grow your guild</h3><p>Heroes come and go, talents stay. Your guild earns points for <span data-gen="talents_all">20</span> talents in four branches.</p>
+<div class="crop"><img src="art/game_talent_grand.png" width="1280" height="748" loading="lazy" alt="The Talents screen: a great violet tree with talent icons on four limbs. A golden burst lights up the horned helm of the Warlord talent."></div></div>
+<div><h3>Fill the codex</h3><p>It counts all <span data-gen="monsters_all">220</span> monsters, every boss, hero and item design your guild has found itself.</p>
+<div class="crop"><img src="art/game_codex_monster.png" width="1280" height="748" loading="lazy" alt="The Codex screen: an open book with the monsters of the Hollow Crypt and their stars. The right page shows the Pall Rat and a line about it."></div></div>
+</section>
+<section class="part realms">
+<h2><span data-gen="realms">20</span> realms, <span data-gen="stages">10,000</span> stages</h2>
+<p>The realm changes every <span data-gen="stages_per_realm">10</span> stages. Each one has its own monsters, gear and boss.</p>
+<div class="crop"><img src="art/game_battle0_0.png" width="1280" height="256" loading="lazy" alt="Heroes fighting forest animals in the green Verdant Vale."></div>
+<div class="crop"><img src="art/game_battle1_0.png" width="1280" height="256" loading="lazy" alt="Heroes fighting stone golems and a wraith in the purple Hollow Crypt."></div>
+<div class="crop"><img src="art/game_boss2.png" width="1280" height="256" loading="lazy" alt="Heroes fighting the Cinder Dragon in the red Ember Wastes."></div>
+<div class="crop"><img src="art/game_battle3_0.png" width="1280" height="256" loading="lazy" alt="Heroes fighting an ice wolf and a frost sprite in snowy Frostspire."></div>
+<div class="crop"><img src="art/game_battle4_0.png" width="1280" height="256" loading="lazy" alt="Heroes fighting a storm spirit and a gargoyle among the towers of the Skye Citadel."></div>
+</section>
+<section class="part alt">
+<h2><span data-gen="hero_kinds">204</span> heroes, <span data-gen="ranks">9</span> ranks</h2>
+<p>You start with a Knight, a Ranger and a Mage. Any hero can arrive at any rank and rise to SSS. <a href="wiki/roster.html">See what each hero does</a>.</p>
+<ul class="faces" data-gen="faces">
+<li><span class="portrait face-0" role="img" aria-label="Knight"></span></li>
+<li><img class="portrait" src="art/portrait_samurai.png" alt="Samurai" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_dragonkin.png" alt="Dragonkin" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_brudek.png" alt="Brudek" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_nuvet.png" alt="Nuvet" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_trillan.png" alt="Trillan" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_ulwen.png" alt="Ulwen" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_talek.png" alt="Talek" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_yelvi.png" alt="Yelvi" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_cadro.png" alt="Cadro" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_xerin.png" alt="Xerin" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_orlen.png" alt="Orlen" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_brovan.png" alt="Brovan" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_elvorn.png" alt="Elvorn" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_skerr.png" alt="Skerr" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_corune.png" alt="Corune" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_eluro.png" alt="Eluro" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_maeven.png" alt="Maeven" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_briska.png" alt="Briska" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_helsa.png" alt="Helsa" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_corbel.png" alt="Corbel" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_zelvo.png" alt="Zelvo" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_lumet.png" alt="Lumet" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_avika.png" alt="Avika" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_zavia.png" alt="Zavia" width="96" height="96" loading="lazy"></li>
+<li><img class="portrait" src="art/portrait_velise.png" alt="Velise" width="96" height="96" loading="lazy"></li>
+</ul>
+</section>
+<section class="part">
+<h2>The players' computers run the realm</h2>
+<p>Every hero, item, coin and trade is a record on the game's own chain. Your node checks each new block and works out the result itself.</p>
+<h3>Loot is rolled after you commit</h3>
+<p class="dim">Your action goes into one block. The random number that decides it comes <span data-gen="settle_blocks">10</span> blocks later.</p>
+<ol class="roll" aria-hidden="true"><li>0</li><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8</li><li>9</li><li>10</li></ol>
+<p class="ends"><span>You commit</span><span>The roll is decided, about <span data-gen="settle_seconds">40</span> seconds later</span></p>
+<div class="facts">
+<div><h3>Invited signers make blocks</h3><p>One block every <span data-gen="block_seconds">4</span> seconds. Each signer has one vote, and more than two thirds must sign. <a href="wiki/signers.html">How voting works</a></p></div>
+<div><h3>Proof of work prices bots</h3><p>New accounts and hunted time cost computing work. It does not choose who makes blocks. <a href="wiki/chain.html">How the chain works</a></p></div>
+</div>
+</section>
+<section class="part alt">
+<h2>What the game cannot promise</h2>
+<p>Read these before you spend time on a realm. The <a href="wiki/security.html">security page</a> has the full list.</p>
+<div class="limits">
+<div><h3>We run all the signers for now</h3><p>The makers of the game own all five nodes that sign blocks in our realm. Until other people hold seats, the realm is only as honest as we are.</p></div>
+<div><h3>Signers can stop or rewrite it</h3><p>Signers with one third of the votes can halt the realm. Signers with more than two thirds can rewrite it.</p></div>
+<div><h3>No outside security check</h3><p>The consensus library, Malachite, is alpha software. Neither it nor this game has had an outside security audit.</p></div>
+<div><h3>Your key is your guild</h3><p>Lose the file <code>wallet.key</code> and nobody can restore your guild. Malware on your PC can steal a wallet that has no passphrase.</p></div>
+</div>
+</section>
+<section class="part" id="download">
+<h2>Download the game</h2>
+<p>Free, for macOS, Windows and Linux. This is an early version, so expect rough edges.</p>
+<div class="facts">
+<div><h3>macOS 11 or later</h3><p><a class="button main" href="https://github.com/SkyeChain/skyechain.github.io/releases/latest/download/SkyechainHeroes-macOS.zip">For Mac</a></p><p>Apple has not checked this app, so macOS stops it the first time. Open System Settings, then Privacy &amp; Security, and press Open Anyway.</p></div>
+<div><h3>Windows 10 or 11</h3><p><a class="button main" href="https://github.com/SkyeChain/skyechain.github.io/releases/latest/download/SkyechainHeroes-Windows.zip">For Windows</a></p><p>Unpack it first. The app is not signed, so Windows warns you. Press More info, then Run anyway.</p></div>
+<div><h3>Linux, 64-bit Intel or AMD</h3><p><a class="button main" href="https://github.com/SkyeChain/skyechain.github.io/releases/latest/download/SkyechainHeroes-Linux.tar.gz">For Linux</a></p><p>Unpack it and run <code>./skyechain-heroes</code>. It needs a Vulkan or OpenGL driver.</p></div>
+</div>
+<ol class="steps">
+<li>Name your guild. The address of our realm is already filled in, so press Join realm.</li>
+<li>Back up <code>wallet.key</code> and set a passphrase in the Realm tab.</li>
+</ol>
+<p>Compare your download with the <a href="https://github.com/SkyeChain/skyechain.github.io/releases/latest/download/SHA256SUMS.txt">checksums</a> if you like. The rules, the consensus code and the node are <a href="https://github.com/SkyeChain/skyechain">open source</a>. <a href="wiki/start.html">Read the full guide</a></p>
+</section>
+</main>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

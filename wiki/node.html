@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Running a node | Skyechain Heroes wiki</title>
+<meta name="description" content="Run the game's node without a window, its options, and the block explorer.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>Running a node</h1>
+<p>The game window already runs a full node. You can also run one without the window, for example on a small computer that stays on.</p>
+<pre><code>cargo build --release -p skyechain
+target/release/skyechain-node --dir my-node --join 'HOST#CODE'</code></pre>
+<p>Replace <code>HOST</code> with the address of any player whose ports are open. Replace <code>CODE</code> with the join code from their Realm tab; a node prints it when it starts. You need the code only the first time. If the wallet has a passphrase, put it in the environment variable <code>SKYECHAIN_PASSPHRASE</code>.</p>
+<h2>All options</h2>
+<pre data-gen="help" tabindex="0">skyechain-node [options]
+  --dir PATH      data folder (default ./skyechain-data)
+  --port N        peer-to-peer port; N+1 welcomes newcomers (default 26656)
+  --new NAME      found a new network as NAME
+  --join HOST#CODE
+                  join the realm HOST[:PORT] belongs to. CODE is the join code its players see
+  --peer HOST     stay connected to HOST[:PORT] too. Repeat it for every other signer, or the realm
+                  stops when the one you joined through does
+  --full-sync     with --join: verify every block since genesis (needs archive peers)
+  --archive       keep every block forever
+  --local         listen on this machine only
+  --hunt NAME     register as NAME if needed, and hunt
+  --stake GOLD    stake GOLD and become a validator once invited and affordable
+  --invite NAME   vote to let NAME sign blocks
+  --remove NAME   vote to take that away again
+  --open-staking  vote to let anyone stake and sign, for good
+  --api [IP:]PORT let the block explorer read this node over HTTP. Read-only, and this
+                  machine only unless you give an IP
+  --audit         check the saved ledger and exit</pre>
+<h2>Ports</h2>
+<p>A node talks to other nodes on TCP port <span data-gen="port">26656</span> and welcomes new players on <span data-gen="welcome_port">26657</span>, the port after it. Open both if others should be able to join through you.</p>
+<p>If you sign blocks, start your node with <code>--peer HOST</code> for every other signer. Nodes behind a home router or a cloud address cannot find each other on their own. Without this they are connected only through the node they joined, and the realm pauses when that node goes offline.</p>
+<h2>With Docker or on AWS</h2>
+<p>The <a href="https://github.com/SkyeChain/skyechain">public chain repository</a> has a <code>deploy/</code> folder with a container image, a compose file for signers, and Terraform for one node on AWS ECS. Its <code>README.md</code> has the steps.</p>
+<h2>How much history a node keeps</h2>
+<p>A normal node keeps the last <span data-gen="keep_blocks">20,000</span> blocks, about <span data-gen="keep_hours">22</span> hours, and removes older ones. It always keeps the full current state. With <code>--archive</code> it keeps every block from then on.</p>
+<p>A new node downloads the current state instead of old blocks, so it starts without history. <code>--full-sync</code> checks every block since the beginning, and needs other nodes that still have them.</p>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-node">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html">Market and trading</a></li>
+<li><a href="node.html" aria-current="page">Running a node</a></li>
+<li><a href="signers.html">Signers and voting</a></li>
+<li><a href="chain.html">How the chain works</a></li>
+<li><a href="security.html">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

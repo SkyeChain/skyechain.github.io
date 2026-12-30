@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started | Skyechain Heroes wiki</title>
+<meta name="description" content="Download the game, name your guild and join a realm.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>Getting started</h1>
+<p>The game is an early version. <a href="../index.html#download">Download it</a>, then join our realm or found your own.</p>
+<h2>Your first minutes</h2>
+<ol>
+<li><strong>Name your guild.</strong> Names have 3 to 16 letters, digits or underscores. The name cannot be changed later.</li>
+<li><strong>Join our realm, or another one.</strong> The address of our realm is already filled in. To join a friend's realm, type a player's address, a <code>#</code> and the join code from their Realm tab, like <code>203.0.113.7#CODE</code>.</li>
+<li><strong>Wait for your name.</strong> Your computer does about <span data-gen="work_register">16,000</span> tries of proof of work, and the next block writes your guild into the chain.</li>
+<li><strong>Your party starts to hunt.</strong> You begin with <span data-gen="start_gold">25</span> gold and three heroes of rank F: <span data-gen="starters">Knight, Ranger, Mage</span>. They stay with you and cannot be traded or used up. A realm's founder begins with <span data-gen="founder_gold">500</span> gold and <span data-gen="min_stake">1,000</span> staked.</li>
+</ol>
+<h2>How hunting pays</h2>
+<ul>
+<li>The game claims hunted time about once a minute, in the background.</li>
+<li>Up to <span data-gen="hunt_hours">2</span> hours of hunting pile up while the game is closed. After that the party stops earning.</li>
+<li>Only the weakest party you had during that time counts. Gear you borrow for a moment does not pay for hours already hunted.</li>
+<li>Most actions cost a fee of <span data-gen="fee">1</span> gold. Joining and claiming are free. The fee goes to whoever makes the block.</li>
+</ul>
+<h2>Keep your guild safe</h2>
+<p>Your guild is one file, <code>wallet.key</code>. Nobody can restore it for you, so make a copy. Set a passphrase in the Realm tab, or the file is stored without encryption.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Where the game keeps its files"><table><thead><tr><th scope="col">System</th><th scope="col">Folder</th></tr></thead><tbody>
+<tr><th scope="row">macOS</th><td><code>~/Library/Application Support/Skyechain Heroes</code></td></tr>
+<tr><th scope="row">Windows</th><td><code>%APPDATA%\Skyechain Heroes</code></td></tr>
+<tr><th scope="row">Linux</th><td><code>~/.local/share/skyechain-heroes</code></td></tr>
+</tbody></table></div>
+<p class="warn">Never run two copies of the same folder while you stake. Signing two different blocks burns half of your stake.</p>
+<h2>Let friends join you</h2>
+<p>The founder, or any player that others connect to, needs TCP ports <span data-gen="port">26656</span> and <span data-gen="welcome_port">26657</span> open to the outside. Give your friends your address and the join code from your Realm tab. The code changes when the signers change; older codes keep working for a long time, but a fresh one is safer. Players behind a home router can join others without opening anything, but nobody can join through them.</p>
+<p>To try a second player on one computer, give it its own folder and port. The address to join is then <code>127.0.0.1:PORT#CODE</code>, with the first player's port and join code.</p>
+<pre><code>skyechain-heroes --dir second-player --port 26700</code></pre>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-start">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html" aria-current="page">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html">Market and trading</a></li>
+<li><a href="node.html">Running a node</a></li>
+<li><a href="signers.html">Signers and voting</a></li>
+<li><a href="chain.html">How the chain works</a></li>
+<li><a href="security.html">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>

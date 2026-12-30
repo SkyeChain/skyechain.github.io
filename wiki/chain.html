@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the chain works | Skyechain Heroes wiki</title>
+<meta name="description" content="Blocks, consensus, random rolls, proof of work and what nodes check.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<div class="wiki">
+<main id="main"><a class="jump" href="#pages">All wiki pages</a>
+<h1>How the chain works</h1>
+<p>The game has no server. The rules and everyone's belongings live on a small blockchain that only runs this game.</p>
+<h2>From a click to a block</h2>
+<ol>
+<li>Your game signs an action, such as a bid, with your wallet key and sends it to other nodes.</li>
+<li>Every <span data-gen="block_seconds">4</span> seconds one signer puts waiting actions into a block. The signer is picked at random for each block.</li>
+<li>The other signers run the block and compare the result with their own. They sign only if it matches.</li>
+<li>Once more than two thirds have signed, the block is final.</li>
+</ol>
+<p>The method is Tendermint consensus, through the Malachite library. A block holds up to <span data-gen="block_txs">400</span> actions and <span data-gen="block_kib">256</span> KiB. One action may be <span data-gen="tx_bytes">1,024</span> bytes.</p>
+<h2>Every node checks everything</h2>
+<p>Each block names a fingerprint of the whole game state: all accounts, heroes, items and auctions. Your node replays the block and compares. A changed game client or database only disagrees with everyone else.</p>
+<p>A new node downloads the current state from one host and checks it against the fingerprint the signers signed. The join code names signers of the realm, and more than 1/3 of them must have signed that fingerprint. So a host cannot make up a state of its own.</p>
+<h2>How rolls stay unpredictable</h2>
+<p>Drops, bosses, summons, crafting and forging need luck. Every block adds a random number that its maker can prove but cannot choose. Your action is written down first. The number that decides it comes <span data-gen="settle_blocks">10</span> blocks later, about <span data-gen="settle_seconds">40</span> seconds.</p>
+<p>One limit remains: a maker can skip its own turn to avoid one bad roll.</p>
+<h2>What proof of work is for</h2>
+<p>Your computer does a little work for each account and for hunted time, so running a thousand accounts costs a thousand times as much. It uses Argon2id with <span data-gen="work_kib">1,024</span> KiB of memory per try.</p>
+<ul>
+<li>A new account takes about <span data-gen="work_register">16,000</span> tries.</li>
+<li>Each hunted second takes about <span data-gen="work_second">32</span> tries.</li>
+</ul>
+<p>This work does not pick blocks and does not secure consensus. The signers do that.</p>
+<h2>What is on the chain</h2>
+<p>Blocks record the actions players signed and who signed each block. They do not record results in words: to know what a summon gave, a node runs the rules. That is why the explorer shows a player's actions and current belongings, but not a list of past drops.</p>
+<h2>Changing the rules</h2>
+<p>A rule change is a hard fork. Every node must update together.</p>
+</main>
+<nav class="pages" id="pages" aria-label="Wiki pages">
+<ul data-gen="nav-chain">
+<li><a href="index.html">Wiki home</a></li>
+<li><a href="start.html">Getting started</a></li>
+<li><a href="heroes.html">Heroes and ranks</a></li>
+<li><a href="roster.html">All heroes</a></li>
+<li><a href="summoning.html">Summoning and ascending</a></li>
+<li><a href="equipment.html">Equipment and rarities</a></li>
+<li><a href="designs.html">All item designs</a></li>
+<li><a href="crafting.html">Crafting and forging</a></li>
+<li><a href="goods.html">Materials and potions</a></li>
+<li><a href="talents.html">Talents and the codex</a></li>
+<li><a href="monsters.html">All monsters</a></li>
+<li><a href="stages.html">Stages and bosses</a></li>
+<li><a href="trading.html">Market and trading</a></li>
+<li><a href="node.html">Running a node</a></li>
+<li><a href="signers.html">Signers and voting</a></li>
+<li><a href="chain.html" aria-current="page">How the chain works</a></li>
+<li><a href="security.html">Security and its limits</a></li>
+</ul>
+</nav>
+</div>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. Pictures of the game are drawn by the game itself from test data, so the names and amounts in them are not real players.</p>
+</footer>
+</body>
+</html>
