@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src https://d289maw3yd9ljp.cloudfront.net; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="skyechain-node" content="https://d289maw3yd9ljp.cloudfront.net">
+<title>Block explorer | Skyechain Heroes</title>
+<meta name="description" content="Blocks, players, signers and auctions of a Skyechain realm, as one node reports them.">
+<meta name="theme-color" content="#14102a">
+<link rel="icon" href="../art/icon.png">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../wiki.css">
+<link rel="stylesheet" href="explorer.css">
+<script src="dom.js" defer></script>
+<script src="pages.js" defer></script>
+<script src="explorer.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<nav class="bar" aria-label="Site">
+<a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
+<a href="../wiki/index.html">Wiki</a>
+<a href="../explorer/index.html" aria-current="page">Explorer</a>
+<a href="../index.html#download">Download</a>
+</nav>
+<main class="explore" id="main">
+<h1>Block explorer</h1>
+<div class="source wait" id="source">
+<p id="state" role="status">Asking the node.</p>
+<p class="dim" id="about"></p>
+<details hidden><summary>Read from another node</summary>
+<form id="node"><div><label for="address">Address of a node on this computer</label><input id="address" type="url" spellcheck="false" autocomplete="off" required></div><button>Use this node</button></form>
+</details>
+</div>
+<div class="tools">
+<form id="search" role="search"><div><label for="query">Block height, player name or address</label><input id="query" spellcheck="false" autocomplete="off" autocapitalize="off" maxlength="40" required></div><button>Search</button></form>
+<nav class="tabs" aria-label="Explorer"><a href="#/">Blocks</a><a href="#/signers">Signers</a><a href="#/market">Market</a></nav>
+</div>
+<div id="view"><noscript><p>The explorer needs JavaScript to ask a node for data.</p></noscript></div>
+</main>
+<footer class="foot">
+<p>Skyechain Heroes is an early version. This page shows what one node reports and sends nothing to the chain.</p>
+</footer>
+</body>
+</html>

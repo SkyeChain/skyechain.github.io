@@ -17,6 +17,7 @@
 <nav class="bar" aria-label="Site">
 <a class="home" href="../index.html"><img src="../art/icon.png" alt="Skyechain Heroes, home" width="32" height="32"></a>
 <a href="../wiki/index.html" aria-current="page">Wiki</a>
+<a href="../explorer/index.html">Explorer</a>
 <a href="../index.html#download">Download</a>
 </nav>
 <div class="wiki">
@@ -65,6 +66,23 @@ target/release/skyechain-node --dir my-node --join 'HOST#CODE'</code></pre>
 </div>
 <p>A normal node keeps the last <span data-gen="keep_blocks">20,000</span> blocks, about <span data-gen="keep_hours">22</span> hours, and removes older ones. It always keeps the full current state. With <code>--archive</code> it keeps every block from then on.</p>
 <p>A new node downloads the current state instead of old blocks, so it starts without history. <code>--full-sync</code> checks every block since the beginning, and needs other nodes that still have them.</p>
+<h2 id="explorer">Use the block explorer</h2>
+<p>The <a href="../explorer/index.html">block explorer</a> is a web page that asks one node what it knows. On the public website that is one of ours. To trust nobody else, read your own node. A node does not answer web pages unless you turn that on. The window version of the game has no such option, so use the node program.</p>
+<ol>
+<li>Start a node with <code>--api</code> and a port:<pre><code>target/release/skyechain-node --dir my-node --join 'HOST#CODE' --api 26680</code></pre></li>
+<li>In the project folder, serve the website on your own machine:<pre><code>python3 -m http.server 8000 --bind 127.0.0.1 --directory web</code></pre></li>
+<li>Open <code>http://127.0.0.1:8000/explorer/</code>.</li>
+</ol>
+<p>The page must come from a web server on your machine. Opened as a file, the node will not answer it.</p>
+<h3>What the port allows</h3>
+<ul>
+<li>It can only be read. It cannot send actions, and it holds no wallet or node keys.</li>
+<li>With only a port number, it listens on your own machine and refuses other websites.</li>
+<li>One answer holds at most <span data-gen="api_page">50</span> entries. A request may be <span data-gen="api_request">4,096</span> bytes. <span data-gen="api_visitors">8</span> requests are answered at a time, and slow ones are dropped.</li>
+<li>With an address such as <code>0.0.0.0:26680</code>, everyone who can reach your machine can read it. The connection is not encrypted, and there is no limit on how often one visitor asks.</li>
+</ul>
+<h3>Point the page at another node</h3>
+<p>Served from your machine, the page only connects to your machine. To publish it for a node elsewhere, change that node's address in two places at the top of <code>web/explorer/index.html</code>: the <code>skyechain-node</code> line and <code>connect-src</code>. A page on HTTPS can only read a node that is on HTTPS too, which needs something in front of it.</p>
 </main>
 <nav class="pages" id="pages" aria-label="Wiki pages">
 <ul data-gen="nav-node">
